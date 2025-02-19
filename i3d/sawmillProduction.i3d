@@ -6,52 +6,40 @@
   </Asset>
 
   <Files>
-    <File fileId="1" filename="textures/industrialSawmill_diffuse.png"/>
-    <File fileId="2" filename="textures/industrialSawmill_normal.png"/>
-    <File fileId="11" filename="textures/industrialSawmill_rusted_diffuse.png"/>
-    <File fileId="3" filename="textures/industrialSawmill_specular.png"/>
-    <File fileId="12" filename="textures/plasticBox_grey_diffuse.dds"/>
-    <File fileId="13" filename="textures/plasticBox_normal.dds"/>
-    <File fileId="14" filename="textures/plasticBox_specular.dds"/>
-    <File fileId="16" filename="textures/warningStripes_green_diffuse.png"/>
-    <File fileId="4" filename="$data/shaders/buildingShader.xml"/>
-    <File fileId="19" filename="$data/shared/warningStripes_diffuse.png"/>
-    <File fileId="17" filename="$data/shared/warningStripes_normal.png"/>
-    <File fileId="18" filename="$data/shared/warningStripes_specular.png"/>
-    <File fileId="15" filename="$dataS/menu/hud/fillTypes/hud_fill_woodChips.png"/>
+    <File fileId="1" filename="sawmill_default.i3d"/>
+    <File fileId="2" filename="sawmill_rusted.i3d"/>
+    <File fileId="3" filename="textures/plasticBox_grey_diffuse.dds"/>
+    <File fileId="4" filename="textures/plasticBox_normal.dds"/>
+    <File fileId="5" filename="textures/plasticBox_specular.dds"/>
+    <File fileId="14" filename="textures/warningStripes_green_diffuse.png"/>
+    <File fileId="6" filename="$data/shaders/buildingShader.xml"/>
+    <File fileId="17" filename="$data/shared/warningStripes_diffuse.png"/>
+    <File fileId="15" filename="$data/shared/warningStripes_normal.png"/>
+    <File fileId="16" filename="$data/shared/warningStripes_specular.png"/>
+    <File fileId="13" filename="$dataS/menu/hud/fillTypes/hud_fill_woodChips.png"/>
   </Files>
 
 
   <Materials>
-    <Material name="box_mat" materialId="5">
-      <Texture fileId="12"/>
-      <Normalmap fileId="13"/>
-      <Glossmap fileId="14"/>
+    <Material name="default" materialId="5" customShaderId="6">
+      <Texture fileId="3"/>
+      <Normalmap fileId="4"/>
+      <Glossmap fileId="5"/>
     </Material>
     <Material name="hud_fill_woodChips_mat" materialId="6">
-      <Texture fileId="15"/>
+      <Texture fileId="13"/>
     </Material>
-    <Material name="industrialSawmill_mat" materialId="7" customShaderId="4">
-      <Texture fileId="1"/>
-      <Normalmap fileId="2"/>
-      <Glossmap fileId="3"/>
+    <Material name="lambert1" materialId="7" diffuseColor="0.494118 0.494118 0.494118 1">
     </Material>
-    <Material name="industrialSawmillRusted_mat" materialId="8" customShaderId="4">
-      <Texture fileId="11"/>
-      <Normalmap fileId="2"/>
-      <Glossmap fileId="3"/>
+    <Material name="warningStripes_mat" materialId="8">
+      <Texture fileId="17"/>
+      <Normalmap fileId="15"/>
+      <Glossmap fileId="16"/>
     </Material>
-    <Material name="lambert1" materialId="9" diffuseColor="0.494118 0.494118 0.494118 1">
-    </Material>
-    <Material name="warningStripes_mat" materialId="10">
-      <Texture fileId="19"/>
-      <Normalmap fileId="17"/>
-      <Glossmap fileId="18"/>
-    </Material>
-    <Material name="warningStripesGreen_mat" materialId="11">
-      <Texture fileId="16"/>
-      <Normalmap fileId="17"/>
-      <Glossmap fileId="18"/>
+    <Material name="warningStripesGreen_mat" materialId="9">
+      <Texture fileId="14"/>
+      <Normalmap fileId="15"/>
+      <Glossmap fileId="16"/>
     </Material>
   </Materials>
 
@@ -60,167 +48,168 @@
   </Shapes>
 
   <Scene>
-    <TransformGroup name="sawmillProduction" nodeId="31">
-      <TransformGroup name="visuals" nodeId="32">
-        <Shape name="industrialSawmill" translation="0 0.000192599 0" rotation="-180 -1.86693e-05 -180" shapeId="1" clipDistance="250" nodeId="33" castsShadows="true" receiveShadows="true" materialIds="7">
-          <Shape name="col" translation="-0.00739281 1.02211 2.27899" shapeId="2" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" nodeId="34" castsShadows="false" receiveShadows="false" distanceBlending="false" renderedInViewports="false" materialIds="9"/>
-        </Shape>
-        <Shape name="industrialSawmillRusted" translation="0 0.000192599 0" rotation="-180 -1.86693e-05 -180" shapeId="1" visibility="false" clipDistance="250" nodeId="35" castsShadows="true" receiveShadows="true" materialIds="8">
-          <Shape name="col" translation="-0.00739281 1.02211 2.27899" shapeId="2" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" nodeId="36" castsShadows="false" receiveShadows="false" distanceBlending="false" renderedInViewports="false" materialIds="9"/>
-        </Shape>
-        <Shape name="plasticBox2" translation="0 0 -4.41191" shapeId="3" clipDistance="250" nodeId="37" castsShadows="true" receiveShadows="true" materialIds="5">
-          <Shape name="object_col" shapeId="4" static="true" nodeId="38" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="9"/>
-          <Shape name="iconWoodChipsDecal" translation="-0.215483 0.785014 0.951387" rotation="90 -0 6.33996e-05" scale="0.3 0.3 0.3" shapeId="5" clipDistance="100" nodeId="39" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="6"/>
-          <Shape name="iconWoodChipsDecal" translation="0.211938 0.785015 -0.951573" rotation="-90 -0 180" scale="0.3 0.3 0.3" shapeId="5" clipDistance="100" nodeId="40" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="6"/>
-          <Shape name="doublefillVolume" translation="-0.00018976 0 -0.000183869" scale="0.96 1 1.04" shapeId="6" nodeId="41" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="9"/>
+    <TransformGroup name="sawmillProduction" nodeId="27">
+      <TransformGroup name="visuals" nodeId="28">
+        <ReferenceNode name="sawmill_default" rotation="-180 0 -180" referenceId="1" nodeId="33"/>
+        <ReferenceNode name="sawmill_rusted" rotation="-180 0 -180" visibility="false" referenceId="2" nodeId="39"/>
+        <Shape name="plasticBox_snow" translation="0 0 -4.412" rotation="90 -0 0" shapeId="1" clipDistance="250" nodeId="41" castsShadows="true" receiveShadows="true" materialIds="5">
+          <Shape name="object_col" rotation="-90 -0 0" shapeId="2" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" nodeId="42" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="7"/>
+          <Shape name="iconWoodChipsDecal" translation="-0.215483 0.951387 -0.785014" rotation="3.39259e-13 6.33996e-05 -5.54257e-12" scale="0.3 0.3 0.3" shapeId="3" clipDistance="100" nodeId="43" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="6"/>
+          <Shape name="iconWoodChipsDecal" translation="0.211938 -0.951573 -0.785015" rotation="-3.39259e-13 5.00896e-06 -180" scale="0.3 0.3 0.3" shapeId="3" clipDistance="100" nodeId="44" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="6"/>
+          <Shape name="doublefillVolume" translation="-0.00018976 -0.000184059 1.61033e-11" rotation="-90 -0 0" scale="0.96 1 1.04" shapeId="4" nodeId="45" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="7"/>
         </Shape>
       </TransformGroup>
-      <TransformGroup name="clearAreas" nodeId="42">
-        <TransformGroup name="clearArea1Start" translation="-4.5 0 -6" nodeId="43">
-          <TransformGroup name="clearArea1Width" translation="0 0 12" nodeId="44"/>
-          <TransformGroup name="clearArea1Height" translation="6 0 0" nodeId="45"/>
+      <TransformGroup name="clearAreas" nodeId="46">
+        <TransformGroup name="clearArea1Start" translation="-4.5 0 -6" nodeId="47">
+          <TransformGroup name="clearArea1Width" translation="0 0 12" nodeId="48"/>
+          <TransformGroup name="clearArea1Height" translation="6 0 0" nodeId="49"/>
         </TransformGroup>
       </TransformGroup>
-      <TransformGroup name="levelAreas" nodeId="46">
-        <TransformGroup name="levelArea1Start" translation="-4.5 0 -6" nodeId="47">
-          <TransformGroup name="levelArea1Width" translation="0 0 12" nodeId="48"/>
-          <TransformGroup name="levelArea1Height" translation="6 0 0" nodeId="49"/>
+      <TransformGroup name="levelAreas" nodeId="50">
+        <TransformGroup name="levelArea1Start" translation="-4.5 0 -6" nodeId="51">
+          <TransformGroup name="levelArea1Width" translation="0 0 12" nodeId="52"/>
+          <TransformGroup name="levelArea1Height" translation="6 0 0" nodeId="53"/>
         </TransformGroup>
       </TransformGroup>
-      <TransformGroup name="indoorAreas" nodeId="50"/>
-      <TransformGroup name="testAreas" nodeId="51">
-        <TransformGroup name="testArea1Start" translation="-4.5 0 -6" nodeId="52">
-          <TransformGroup name="testArea1End" translation="6 2 12" nodeId="53"/>
+      <TransformGroup name="indoorAreas" nodeId="54">
+        <TransformGroup name="indoorArea1Start" translation="-0.361382 0 -5.31127" nodeId="55">
+          <TransformGroup name="indoorArea1Width" translation="0 0 1.76669" nodeId="56"/>
+          <TransformGroup name="indoorArea1Height" translation="0.714962 0 0" rotation="-0.551587 -0 0" nodeId="57"/>
         </TransformGroup>
       </TransformGroup>
-      <TransformGroup name="tipOcclusionUpdateAreas" nodeId="54">
-        <TransformGroup name="tipOcclusionUpdateArea1Start" translation="-4.5 0 -6" nodeId="55">
-          <TransformGroup name="tipOcclusionUpdateArea1End" translation="6 0 12" nodeId="56"/>
+      <TransformGroup name="testAreas" nodeId="58">
+        <TransformGroup name="testArea1Start" translation="-4.5 0 -6" nodeId="59">
+          <TransformGroup name="testArea1End" translation="12.5 2 12" nodeId="60"/>
         </TransformGroup>
       </TransformGroup>
-      <TransformGroup name="triggers" nodeId="57">
-        <Shape name="infoTrigger" translation="1 0 0" scale="0.45 0.6 0.4" shapeId="7" visibility="false" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" nodeId="58" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="9"/>
-        <TransformGroup name="teleportNode" translation="-2.37826 -1.44772 0" nodeId="59"/>
-        <Shape name="playerTrigger" translation="0 0 2.34985" shapeId="8" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" clipDistance="600" nodeId="60" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="9">
-          <TransformGroup name="playerTriggerMarker" translation="-6.10352e-07 0.2 -3.05176e-07" scale="0.7 0.7 0.7" nodeId="61"/>
+      <TransformGroup name="tipOcclusionUpdateAreas" nodeId="61">
+        <TransformGroup name="tipOcclusionUpdateArea1Start" translation="-4.5 0 -6" nodeId="62">
+          <TransformGroup name="tipOcclusionUpdateArea1End" translation="6 0 12" nodeId="63"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="triggers" nodeId="64">
+        <Shape name="infoTrigger" translation="1 0 0" scale="0.45 0.6 0.4" shapeId="5" visibility="false" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" nodeId="65" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="7"/>
+        <TransformGroup name="teleportNode" translation="-2.37826 -1.44772 0" nodeId="66"/>
+        <Shape name="playerTrigger" translation="0 0 2.34985" shapeId="6" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" clipDistance="600" nodeId="67" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="7">
+          <TransformGroup name="playerTriggerMarker" translation="-6.10352e-07 0.2 -3.05176e-07" scale="0.7 0.7 0.7" nodeId="68"/>
         </Shape>
       </TransformGroup>
-      <TransformGroup name="collisions" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="62"/>
-      <TransformGroup name="sellingStation" translation="5.26166 0 0" nodeId="63">
-        <Shape name="unloadWoodTrigger" translation="-1.22545 0.0527426 0" shapeId="9" visibility="false" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000800" objectMask="0x1000000" nodeId="64" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="9"/>
-        <Shape name="unloadWoodPlayerTrigger" translation="-5 0.2 5.17205" shapeId="8" visibility="false" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x110000" clipDistance="600" objectMask="0x100000" nodeId="65" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="9"/>
-        <TransformGroup name="unloadWoodPlayerTriggerMarker" translation="-5 0.2 5.17205" nodeId="66"/>
-        <TransformGroup name="unloadWoodTriggerMarker" translation="-1.3 0 0" nodeId="67"/>
-        <TransformGroup name="unloadWoodTriggerAINode" translation="-1.3 1.51833e-07 6.39083e-08" rotation="0 -5.00896e-06 0" nodeId="68"/>
-        <TransformGroup name="warningStripeGroup-wood" translation="-1.3 0 0" nodeId="69">
-          <Shape name="warningStripe" translation="3 0 5.5" shapeId="10" nodeId="70" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="11"/>
-          <Shape name="warningStripe" translation="-3 0 5.5" shapeId="11" nodeId="71" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="11"/>
-          <Shape name="warningStripe" translation="3 0 -5.5" shapeId="12" nodeId="72" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="11"/>
-          <Shape name="warningStripe" translation="-3 0 -5.5" shapeId="13" nodeId="73" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="11"/>
+      <TransformGroup name="collisions" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="69"/>
+      <TransformGroup name="sellingStation" translation="5.26166 0 0" nodeId="70">
+        <Shape name="unloadWoodTrigger" translation="-1.22545 0.0527426 0" shapeId="7" visibility="false" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000800" objectMask="0x1000000" nodeId="71" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="7"/>
+        <Shape name="unloadWoodPlayerTrigger" translation="-5 0.2 5.17205" shapeId="6" visibility="false" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x110000" clipDistance="600" objectMask="0x100000" nodeId="72" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="7"/>
+        <TransformGroup name="unloadWoodPlayerTriggerMarker" translation="-5 0.2 5.17205" nodeId="73"/>
+        <TransformGroup name="unloadWoodTriggerMarker" translation="-1.3 0 0" nodeId="74"/>
+        <TransformGroup name="unloadWoodTriggerAINode" translation="-1.3 1.51833e-07 6.39083e-08" rotation="0 -5.00896e-06 0" nodeId="75"/>
+        <TransformGroup name="warningStripeGroup-wood" translation="-1.3 0 0" nodeId="76">
+          <Shape name="warningStripe" translation="3 0 5.5" shapeId="8" nodeId="77" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="9"/>
+          <Shape name="warningStripe" translation="-3 0 5.5" shapeId="9" nodeId="78" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="9"/>
+          <Shape name="warningStripe" translation="3 0 -5.5" shapeId="10" nodeId="79" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="9"/>
+          <Shape name="warningStripe" translation="-3 0 -5.5" shapeId="11" nodeId="80" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="9"/>
         </TransformGroup>
-        <Shape name="unloadBulkTrigger" translation="-1.28594 0 0" shapeId="14" visibility="false" kinematic="true" compound="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" nodeId="74" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="9"/>
-        <Shape name="unloadPalletTrigger" translation="-1.3 0 0.337722" rotation="-0 90 0" shapeId="15" visibility="false" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x10000" nodeId="75" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="9"/>
+        <Shape name="unloadBulkTrigger" translation="-1.28594 0 0" shapeId="12" visibility="false" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" nodeId="81" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="7"/>
+        <Shape name="unloadPalletTrigger" translation="-1.3 0 0.337722" rotation="-0 90 0" shapeId="13" visibility="false" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x10000" nodeId="82" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="7"/>
       </TransformGroup>
-      <TransformGroup name="production" nodeId="76">
-        <TransformGroup name="woodchipLoad" nodeId="77">
-          <Shape name="loadWoodchipTrigger" translation="0 0.965296 -6.95394" shapeId="16" visibility="false" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000000" objectMask="0x1000000" nodeId="78" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="9"/>
-          <TransformGroup name="loadWoodchipTriggerMarker" translation="0 0.657748 -6.46238" nodeId="79"/>
+      <TransformGroup name="production" nodeId="83">
+        <TransformGroup name="woodchipLoad" nodeId="84">
+          <Shape name="loadWoodchipTrigger" translation="0 0.965296 -6.95394" shapeId="14" visibility="false" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000000" objectMask="0x1000000" nodeId="85" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="7"/>
+          <TransformGroup name="loadWoodchipTriggerMarker" translation="0 0.657748 -6.46238" nodeId="86"/>
         </TransformGroup>
-        <TransformGroup name="palletSpawners" translation="-2.45221 0 0" nodeId="80">
-          <TransformGroup name="spawner-1-pallet" translation="-2.32861e-07 0 4" rotation="-0 90 0" nodeId="81">
-            <TransformGroup name="spawnSpace1start" translation="-1.7 0 1.1" nodeId="82">
-              <TransformGroup name="spawnSpace1end" translation="3 0 2.27374e-15" nodeId="83"/>
+        <TransformGroup name="palletSpawners" translation="-2.45221 0 0" nodeId="87">
+          <TransformGroup name="spawner-1-pallet" translation="-2.32861e-07 0 4" rotation="-0 90 0" nodeId="88">
+            <TransformGroup name="spawnSpace1start" translation="-1.7 0 1.1" nodeId="89">
+              <TransformGroup name="spawnSpace1end" translation="3 0 2.27374e-15" nodeId="90"/>
             </TransformGroup>
-            <TransformGroup name="spawnSpace2start" translation="-1.7 0.75 1.1" nodeId="84">
-              <TransformGroup name="spawnSpace2end" translation="3 0 2.27374e-15" nodeId="85"/>
+            <TransformGroup name="spawnSpace2start" translation="-1.7 0.75 1.1" nodeId="91">
+              <TransformGroup name="spawnSpace2end" translation="3 0 2.27374e-15" nodeId="92"/>
             </TransformGroup>
-            <TransformGroup name="spawnSpace3start" translation="-1.7 1.5 1.1" nodeId="86">
-              <TransformGroup name="spawnSpace3end" translation="3 0 2.27374e-15" nodeId="87"/>
+            <TransformGroup name="spawnSpace3start" translation="-1.7 1.5 1.1" nodeId="93">
+              <TransformGroup name="spawnSpace3end" translation="3 0 2.27374e-15" nodeId="94"/>
             </TransformGroup>
-            <TransformGroup name="spawnSpace4start" translation="-1.7 0 0" nodeId="88">
-              <TransformGroup name="spawnSpace4end" translation="3 0 2.27374e-15" nodeId="89"/>
+            <TransformGroup name="spawnSpace4start" translation="-1.7 0 0" nodeId="95">
+              <TransformGroup name="spawnSpace4end" translation="3 0 2.27374e-15" nodeId="96"/>
             </TransformGroup>
-            <TransformGroup name="spawnSpace5start" translation="-1.7 0.75 0" nodeId="90">
-              <TransformGroup name="spawnSpace5end" translation="3 0 2.27374e-15" nodeId="91"/>
+            <TransformGroup name="spawnSpace5start" translation="-1.7 0.75 0" nodeId="97">
+              <TransformGroup name="spawnSpace5end" translation="3 0 2.27374e-15" nodeId="98"/>
             </TransformGroup>
-            <TransformGroup name="spawnSpace6start" translation="-1.7 1.5 0" nodeId="92">
-              <TransformGroup name="spawnSpace6end" translation="3 0 2.27374e-15" nodeId="93"/>
+            <TransformGroup name="spawnSpace6start" translation="-1.7 1.5 0" nodeId="99">
+              <TransformGroup name="spawnSpace6end" translation="3 0 2.27374e-15" nodeId="100"/>
             </TransformGroup>
-            <TransformGroup name="spawnSpace7start" translation="-1.7 0 -1.1" nodeId="94">
-              <TransformGroup name="spawnSpace4end" translation="3 0 2.27374e-15" nodeId="95"/>
+            <TransformGroup name="spawnSpace7start" translation="-1.7 0 -1.1" nodeId="101">
+              <TransformGroup name="spawnSpace4end" translation="3 0 2.27374e-15" nodeId="102"/>
             </TransformGroup>
-            <TransformGroup name="spawnSpace8start" translation="-1.7 0.75 -1.1" nodeId="96">
-              <TransformGroup name="spawnSpace5end" translation="3 0 2.27374e-15" nodeId="97"/>
+            <TransformGroup name="spawnSpace8start" translation="-1.7 0.75 -1.1" nodeId="103">
+              <TransformGroup name="spawnSpace5end" translation="3 0 2.27374e-15" nodeId="104"/>
             </TransformGroup>
-            <TransformGroup name="spawnSpace9start" translation="-1.7 1.5 -1.1" nodeId="98">
-              <TransformGroup name="spawnSpace6end" translation="3 0 2.27374e-15" nodeId="99"/>
+            <TransformGroup name="spawnSpace9start" translation="-1.7 1.5 -1.1" nodeId="105">
+              <TransformGroup name="spawnSpace6end" translation="3 0 2.27374e-15" nodeId="106"/>
             </TransformGroup>
-            <TransformGroup name="warningStripeGroup-3x3" nodeId="100">
-              <Shape name="warningStripe" translation="1.5 0 1.5" shapeId="10" nodeId="101" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="10"/>
-              <Shape name="warningStripe" translation="-1.5 0 1.5" shapeId="17" nodeId="102" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="10"/>
-              <Shape name="warningStripe" translation="1.5 0 -1.5" shapeId="18" nodeId="103" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="10"/>
-              <Shape name="warningStripe" translation="-1.5 0 -1.5" shapeId="13" nodeId="104" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="10"/>
+            <TransformGroup name="warningStripeGroup-3x3" nodeId="107">
+              <Shape name="warningStripe" translation="1.5 0 1.5" shapeId="8" nodeId="108" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
+              <Shape name="warningStripe" translation="-1.5 0 1.5" shapeId="15" nodeId="109" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
+              <Shape name="warningStripe" translation="1.5 0 -1.5" shapeId="16" nodeId="110" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
+              <Shape name="warningStripe" translation="-1.5 0 -1.5" shapeId="11" nodeId="111" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
             </TransformGroup>
           </TransformGroup>
-          <TransformGroup name="spawner-2-woodbeam" translation="-2.38419e-07 0 0" rotation="-0 90 0" nodeId="105">
-            <TransformGroup name="spawnSpace1start" translation="-1.5 0 1.1" nodeId="106">
-              <TransformGroup name="spawnSpace1end" translation="3 0 2.27374e-15" nodeId="107"/>
+          <TransformGroup name="spawner-2-woodbeam" translation="-2.38419e-07 0 0" rotation="-0 90 0" nodeId="112">
+            <TransformGroup name="spawnSpace1start" translation="-1.5 0 1.1" nodeId="113">
+              <TransformGroup name="spawnSpace1end" translation="3 0 2.27374e-15" nodeId="114"/>
             </TransformGroup>
-            <TransformGroup name="spawnSpace2start" translation="-1.5 1.8 1.1" nodeId="108">
-              <TransformGroup name="spawnSpace2end" translation="3 0 2.27374e-15" nodeId="109"/>
+            <TransformGroup name="spawnSpace2start" translation="-1.5 1.8 1.1" nodeId="115">
+              <TransformGroup name="spawnSpace2end" translation="3 0 2.27374e-15" nodeId="116"/>
             </TransformGroup>
-            <TransformGroup name="spawnSpace3start" translation="-1.5 0 0" nodeId="110">
-              <TransformGroup name="spawnSpace4end" translation="3 0 2.27374e-15" nodeId="111"/>
+            <TransformGroup name="spawnSpace3start" translation="-1.5 0 0" nodeId="117">
+              <TransformGroup name="spawnSpace4end" translation="3 0 2.27374e-15" nodeId="118"/>
             </TransformGroup>
-            <TransformGroup name="spawnSpace4start" translation="-1.5 1.8 0" nodeId="112">
-              <TransformGroup name="spawnSpace5end" translation="3 0 2.27374e-15" nodeId="113"/>
+            <TransformGroup name="spawnSpace4start" translation="-1.5 1.8 0" nodeId="119">
+              <TransformGroup name="spawnSpace5end" translation="3 0 2.27374e-15" nodeId="120"/>
             </TransformGroup>
-            <TransformGroup name="spawnSpace5start" translation="-1.5 0 -1.1" nodeId="114">
-              <TransformGroup name="spawnSpace4end" translation="3 0 2.27374e-15" nodeId="115"/>
+            <TransformGroup name="spawnSpace5start" translation="-1.5 0 -1.1" nodeId="121">
+              <TransformGroup name="spawnSpace4end" translation="3 0 2.27374e-15" nodeId="122"/>
             </TransformGroup>
-            <TransformGroup name="spawnSpace6start" translation="-1.5 1.8 -1.1" nodeId="116">
-              <TransformGroup name="spawnSpace5end" translation="3 0 2.27374e-15" nodeId="117"/>
+            <TransformGroup name="spawnSpace6start" translation="-1.5 1.8 -1.1" nodeId="123">
+              <TransformGroup name="spawnSpace5end" translation="3 0 2.27374e-15" nodeId="124"/>
             </TransformGroup>
-            <TransformGroup name="warningStripeGroup-3x3" nodeId="118">
-              <Shape name="warningStripe" translation="1.5 0 1.5" shapeId="10" nodeId="119" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="10"/>
-              <Shape name="warningStripe" translation="-1.5 0 1.5" shapeId="17" nodeId="120" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="10"/>
-              <Shape name="warningStripe" translation="1.5 0 -1.5" shapeId="18" nodeId="121" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="10"/>
-              <Shape name="warningStripe" translation="-1.5 0 -1.5" shapeId="13" nodeId="122" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="10"/>
+            <TransformGroup name="warningStripeGroup-3x3" nodeId="125">
+              <Shape name="warningStripe" translation="1.5 0 1.5" shapeId="8" nodeId="126" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
+              <Shape name="warningStripe" translation="-1.5 0 1.5" shapeId="15" nodeId="127" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
+              <Shape name="warningStripe" translation="1.5 0 -1.5" shapeId="16" nodeId="128" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
+              <Shape name="warningStripe" translation="-1.5 0 -1.5" shapeId="11" nodeId="129" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
             </TransformGroup>
           </TransformGroup>
-          <TransformGroup name="spawner-3-boards" translation="-2.38419e-07 0 -4" rotation="-0 90 0" nodeId="123">
-            <TransformGroup name="spawnSpace1start" translation="-1.4 0 1.1" nodeId="124">
-              <TransformGroup name="spawnSpace1end" translation="3 0 2.27374e-15" nodeId="125"/>
+          <TransformGroup name="spawner-3-boards" translation="-2.38419e-07 0 -4" rotation="-0 90 0" nodeId="130">
+            <TransformGroup name="spawnSpace1start" translation="-1.4 0 1.1" nodeId="131">
+              <TransformGroup name="spawnSpace1end" translation="3 0 2.27374e-15" nodeId="132"/>
             </TransformGroup>
-            <TransformGroup name="spawnSpace2start" translation="-1.4 1 1.1" nodeId="126">
-              <TransformGroup name="spawnSpace2end" translation="3 0 2.27374e-15" nodeId="127"/>
+            <TransformGroup name="spawnSpace2start" translation="-1.4 1 1.1" nodeId="133">
+              <TransformGroup name="spawnSpace2end" translation="3 0 2.27374e-15" nodeId="134"/>
             </TransformGroup>
-            <TransformGroup name="spawnSpace3start" translation="-1.4 2 1.1" nodeId="128">
-              <TransformGroup name="spawnSpace3end" translation="3 0 2.27374e-15" nodeId="129"/>
+            <TransformGroup name="spawnSpace3start" translation="-1.4 2 1.1" nodeId="135">
+              <TransformGroup name="spawnSpace3end" translation="3 0 2.27374e-15" nodeId="136"/>
             </TransformGroup>
-            <TransformGroup name="spawnSpace4start" translation="-1.4 0 0" nodeId="130">
-              <TransformGroup name="spawnSpace4end" translation="3 0 2.27374e-15" nodeId="131"/>
+            <TransformGroup name="spawnSpace4start" translation="-1.4 0 0" nodeId="137">
+              <TransformGroup name="spawnSpace4end" translation="3 0 2.27374e-15" nodeId="138"/>
             </TransformGroup>
-            <TransformGroup name="spawnSpace5start" translation="-1.4 1 0" nodeId="132">
-              <TransformGroup name="spawnSpace5end" translation="3 0 2.27374e-15" nodeId="133"/>
+            <TransformGroup name="spawnSpace5start" translation="-1.4 1 0" nodeId="139">
+              <TransformGroup name="spawnSpace5end" translation="3 0 2.27374e-15" nodeId="140"/>
             </TransformGroup>
-            <TransformGroup name="spawnSpace6start" translation="-1.4 2 0" nodeId="134">
-              <TransformGroup name="spawnSpace6end" translation="3 0 2.27374e-15" nodeId="135"/>
+            <TransformGroup name="spawnSpace6start" translation="-1.4 2 0" nodeId="141">
+              <TransformGroup name="spawnSpace6end" translation="3 0 2.27374e-15" nodeId="142"/>
             </TransformGroup>
-            <TransformGroup name="spawnSpace7start" translation="-1.4 0 -1.1" nodeId="136">
-              <TransformGroup name="spawnSpace4end" translation="3 0 2.27374e-15" nodeId="137"/>
+            <TransformGroup name="spawnSpace7start" translation="-1.4 0 -1.1" nodeId="143">
+              <TransformGroup name="spawnSpace4end" translation="3 0 2.27374e-15" nodeId="144"/>
             </TransformGroup>
-            <TransformGroup name="spawnSpace8start" translation="-1.4 1 -1.1" nodeId="138">
-              <TransformGroup name="spawnSpace5end" translation="3 0 2.27374e-15" nodeId="139"/>
+            <TransformGroup name="spawnSpace8start" translation="-1.4 1 -1.1" nodeId="145">
+              <TransformGroup name="spawnSpace5end" translation="3 0 2.27374e-15" nodeId="146"/>
             </TransformGroup>
-            <TransformGroup name="spawnSpace9start" translation="-1.4 2 -1.1" nodeId="140">
-              <TransformGroup name="spawnSpace6end" translation="3 0 2.27374e-15" nodeId="141"/>
+            <TransformGroup name="spawnSpace9start" translation="-1.4 2 -1.1" nodeId="147">
+              <TransformGroup name="spawnSpace6end" translation="3 0 2.27374e-15" nodeId="148"/>
             </TransformGroup>
-            <TransformGroup name="warningStripeGroup-3x3" nodeId="142">
-              <Shape name="warningStripe" translation="1.5 0 1.5" shapeId="10" nodeId="143" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="10"/>
-              <Shape name="warningStripe" translation="-1.5 0 1.5" shapeId="17" nodeId="144" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="10"/>
-              <Shape name="warningStripe" translation="1.5 0 -1.5" shapeId="18" nodeId="145" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="10"/>
-              <Shape name="warningStripe" translation="-1.5 0 -1.5" shapeId="13" nodeId="146" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="10"/>
+            <TransformGroup name="warningStripeGroup-3x3" nodeId="149">
+              <Shape name="warningStripe" translation="1.5 0 1.5" shapeId="8" nodeId="150" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
+              <Shape name="warningStripe" translation="-1.5 0 1.5" shapeId="15" nodeId="151" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
+              <Shape name="warningStripe" translation="1.5 0 -1.5" shapeId="16" nodeId="152" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
+              <Shape name="warningStripe" translation="-1.5 0 -1.5" shapeId="11" nodeId="153" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
             </TransformGroup>
           </TransformGroup>
         </TransformGroup>

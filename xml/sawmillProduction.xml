@@ -28,6 +28,7 @@
     <base>
         <filename>i3d/sawmillProduction.i3d</filename>
         <canBeRenamed>true</canBeRenamed>
+        <boughtWithFarmland>true</boughtWithFarmland>
     </base>
 
     <placement useRandomYRotation="false" useManualYRotation="true" >
@@ -49,7 +50,9 @@
         </levelAreas>
     </leveling>
 
-    <indoorAreas />
+    <indoorAreas>
+        <indoorArea startNode="indoorArea1Start" widthNode="indoorArea1Width" heightNode="indoorArea1Height"/>
+    </indoorAreas>
 
     <tipOcclusionUpdateAreas>
         <tipOcclusionUpdateArea startNode="tipOcclusionUpdateArea1Start" endNode="tipOcclusionUpdateArea1End" />
@@ -203,6 +206,9 @@
         <i3dMapping id="levelArea1Start" node="0>2|0" />
         <i3dMapping id="levelArea1Width" node="0>2|0|0" />
         <i3dMapping id="levelArea1Height" node="0>2|0|1" />
+        <i3dMapping id="indoorArea1Start" node="0>3|0" />
+        <i3dMapping id="indoorArea1Width" node="0>3|0|0" />
+        <i3dMapping id="indoorArea1Height" node="0>3|0|1" />
         <i3dMapping id="testArea1Start" node="0>4|0" />
         <i3dMapping id="testArea1End" node="0>4|0|0" />
         <i3dMapping id="tipOcclusionUpdateArea1Start" node="0>5|0" />
