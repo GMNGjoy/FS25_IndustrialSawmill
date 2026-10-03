@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <translationContributors/>
+    <texts>
+        <text name="shopItem_industrialSawmill" text="Scierie industrielle (Production)" />
+        <text name="shopItem_industrialSawmillSell" text="Scierie industrielle (Vendre ici)" />
+        <text name="shopItem_industrialSawmillBuy" text="Scierie industrielle (Acheter ici)" />
+        <text name="shopItem_industrialSawmillWarehouse" text="Scierie industrielle (Entrepôt)" />
+        <text name="shopItem_industrialSawmillAuto" text="Scierie industrielle (Production, Auto)" />
+        <text name="shopItem_industrialSawmillDelivery" text="Distribution industrielle de bois" />
+        <text name="shopItem_industrialExtensionSmall" text="Agrandissement industriel (Petit)" />
+        <text name="shopItem_industrialExtensionLarge" text="Agrandissement industriel (Grand)" />
+        
+        <text name="function_woodProductSell" text="Vendez directement du bois, des produits en bois sur palettes et des copeaux de bois!" />
+        <text name="function_woodProductBuy" text="Pas envie de faire de la foresterie? Achetez ici des produits en bois sur palettes!" />
+        <text name="function_woodStorageDelivery" text="Entreposez &amp; livrez du bois en vrac." />
+        <text name="function_woodChipDelivery" text="Entreposez &amp; livrez des copeaux de bois en vrac." />
+        <text name="function_sawmillExtension" text="Augmente la capacité d'entreposage de votre scierie. Doit être placé près d'une scierie." />
+        
+        <text name="warning_sawmillTooFar" text="Un agrandissement de scierie doit être placé à côté d'une scierie." />
+        
+        <text name="configuration_visual" text="Apparence de la scierie" />
+        <text name="configuration_rusted" text="Rouillée mais fiable" />
+        <text name="configuration_sawhorse" text="Scie à poutres" />
+        <text name="configuration_logPile" text="Pile de billots" />
+        <text name="configuration_oldBoards" text="Vieilles planches" />
+        <text name="configuration_newBoards" text="Planches neuves" />
+        <text name="configuration_construction" text="Matériaux de construction" />
+        <text name="configuration_none" text="Aucun visuel" />
+
+        <text name="delivery" text="Livraison" />
+    </texts>
+</l10n>

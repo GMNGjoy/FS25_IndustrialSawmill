@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <translationContributors/>
+    <texts>
+        <text name="shopItem_industrialSawmill" text="Промышленная лесопилка (Производство)" />
+        <text name="shopItem_industrialSawmillSell" text="Промышленная лесопилка (Продажа)" />
+        <text name="shopItem_industrialSawmillBuy" text="Промышленная лесопилка (Покупка)" />
+        <text name="shopItem_industrialSawmillWarehouse" text="Промышленная лесопилка (Склад)" />
+        <text name="shopItem_industrialSawmillAuto" text="Промышленная лесопилка (Производство, Авто)" />
+        <text name="shopItem_industrialSawmillDelivery" text="Промышленное распределение древесины" />
+        <text name="shopItem_industrialExtensionSmall" text="Промышленное расширение (Малое)" />
+        <text name="shopItem_industrialExtensionLarge" text="Промышленное расширение (Большое)" />
+        
+        <text name="function_woodProductSell" text="Продавайте напрямую древесину, изделия из дерева на поддонах и щепу!" />
+        <text name="function_woodProductBuy" text="Не хотите заниматься лесозаготовкой? Покупайте здесь изделия из дерева на поддонах!" />
+        <text name="function_woodStorageDelivery" text="Хранение &amp; доставка древесины навалом." />
+        <text name="function_woodChipDelivery" text="Хранение &amp; доставка щепы навалом." />
+        <text name="function_sawmillExtension" text="Увеличивает вместимость склада вашей лесопилки. Необходимо размещать рядом с лесопилкой." />
+        
+        <text name="warning_sawmillTooFar" text="Расширение лесопилки необходимо разместить рядом с лесопилкой." />
+        
+        <text name="configuration_visual" text="Внешний вид лесопилки" />
+        <text name="configuration_rusted" text="Ржавая, но надёжная" />
+        <text name="configuration_sawhorse" text="Брусовая пила" />
+        <text name="configuration_logPile" text="Штабель брёвен" />
+        <text name="configuration_oldBoards" text="Старые доски" />
+        <text name="configuration_newBoards" text="Новые доски" />
+        <text name="configuration_construction" text="Стройматериалы" />
+        <text name="configuration_none" text="Без декора" />
+
+        <text name="delivery" text="Доставка" />
+    </texts>
+</l10n>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <modDesc descVersion="95">
     <author>GMNGjoy</author>
-    <version>1.0.0.0</version>
+    <version>1.0.1.0</version>
     <title>
         <en>Industrial Sawmill</en>
         <de>Industrielles Sägewerk</de>
@@ -51,6 +51,12 @@ If you wish to place a shed over the sawmill - place the shed first, then using 
 
 For license & feedback, please visit
 GitHub link: https://github.com/GMNGjoy/FS25_IndustrialSawmill
+
+CHANGELOG 1.1.0.0
+- Added a "Delivery" Sawmill placeable to facilitate delivering wood from the field to any production.
+- Added a "Woodchip Delivery" placeable to facilitate delivering woodchips from the field to any production.
+- Added visual variations that can be chosen when placing all sawmill variations - allowing more customization of the sawmill visual.
+- Added in full translation support.
 ]]></en>
         <de><![CDATA[
 Bist du es leid, über die gesamte Karte zu fahren, um dein Holz zu verkaufen, oder willst du ein kleines und effizientes Sägewerk direkt auf deinem Hof? Dann ist diese Mod genau das Richtige für dich.
@@ -95,6 +101,11 @@ Hinweis zur Platzierung: Wenn du eine Halle über dem Sägewerk platzieren möch
 
 Besucht für Lizenz & Feedback bitte
 GitHub-Link: https://github.com/GMNGjoy/FS25_IndustrialSawmill
+
+CHANGELOG 1.1.0.0
+- Platzierbare „Liefer"-Sägewerksversion hinzugefügt, um Holz vom Feld an jedes Sägewerk liefern zu können
+- Platzierbare „Silo"- und „Erweiterungs"-Objekte hinzugefügt, mit denen sich die Lagerkapazität jeder Sägewerksversion erweitern lässt
+- Visuelle Varianten hinzugefügt, die beim Platzieren aller Sägewerksversionen ausgewählt werden können - für mehr optische Anpassungsmöglichkeiten des Sägewerks
 ]]></de>
     </description>
     <iconFilename>icon_industrialSawmill.dds</iconFilename>
@@ -105,6 +116,8 @@ GitHub-Link: https://github.com/GMNGjoy/FS25_IndustrialSawmill
         <storeItem xmlFilename="xml/sawmillBuypoint.xml"/>
         <storeItem xmlFilename="xml/sawmillWarehouse.xml"/>
         <storeItem xmlFilename="xml/sawmillProductionAuto.xml"/>
+        <storeItem xmlFilename="xml/sawmillDelivery.xml"/>
+        <storeItem xmlFilename="xml/woodchipDelivery.xml"/>
     </storeItems>
     <l10n filenamePrefix="languages/l10n"/>
 </modDesc>

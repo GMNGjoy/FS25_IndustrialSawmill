@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <translationContributors/>
+    <texts>
+        <text name="shopItem_industrialSawmill" text="Ipari fűrésztelep (Termelés)" />
+        <text name="shopItem_industrialSawmillSell" text="Ipari fűrésztelep (Eladás itt)" />
+        <text name="shopItem_industrialSawmillBuy" text="Ipari fűrésztelep (Vásárlás itt)" />
+        <text name="shopItem_industrialSawmillWarehouse" text="Ipari fűrésztelep (Raktár)" />
+        <text name="shopItem_industrialSawmillAuto" text="Ipari fűrésztelep (Termelés, Auto)" />
+        <text name="shopItem_industrialSawmillDelivery" text="Ipari faanyag-elosztó" />
+        <text name="shopItem_industrialExtensionSmall" text="Ipari bővítmény (Kicsi)" />
+        <text name="shopItem_industrialExtensionLarge" text="Ipari bővítmény (Nagy)" />
+        
+        <text name="function_woodProductSell" text="Adj el közvetlenül fát, raklapos fatermékeket és faaprítékot!" />
+        <text name="function_woodProductBuy" text="Nincs kedved az erdészethez? Vásárolj itt raklapos fatermékeket!" />
+        <text name="function_woodStorageDelivery" text="Fa tárolása &amp; szállítása ömlesztve." />
+        <text name="function_woodChipDelivery" text="Faapríték tárolása &amp; szállítása ömlesztve." />
+        <text name="function_sawmillExtension" text="Növeli a fűrésztelep tárolókapacitását. Fűrésztelep közelébe kell helyezni." />
+        
+        <text name="warning_sawmillTooFar" text="A fűrésztelep-bővítményt fűrésztelep mellé kell helyezni." />
+        
+        <text name="configuration_visual" text="Fűrésztelep megjelenése" />
+        <text name="configuration_rusted" text="Rozsdás, de megbízható" />
+        <text name="configuration_sawhorse" text="Gerendafűrész" />
+        <text name="configuration_logPile" text="Rönkhalom" />
+        <text name="configuration_oldBoards" text="Régi deszkák" />
+        <text name="configuration_newBoards" text="Új deszkák" />
+        <text name="configuration_construction" text="Építőanyagok" />
+        <text name="configuration_none" text="Nincs dekoráció" />
+
+        <text name="delivery" text="Szállítás" />
+    </texts>
+</l10n>

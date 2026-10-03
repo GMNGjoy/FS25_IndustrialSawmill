@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="productionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://validation.gdn.giants-software.com/xml/fs25/placeable.xsd">
+    <storeData>
+        <name>$l10n_shopItem_industrialSawmillDelivery</name>
+        <functions>
+            <function>$l10n_function_productionPoint</function>
+            <function>$l10n_function_woodStorageDelivery</function>
+        </functions>
+        <image>icons/store_industrialSawmillDelivery.png</image>
+        <price>5000</price>
+        <lifetime>100</lifetime>
+        <dailyUpkeep>0.3</dailyUpkeep>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <rotation>110</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>productionPoints</category>
+        <brush>
+            <type>placeable</type>
+            <category>production</category>
+            <tab>factories</tab>
+        </brush>
+        <storeIconRendering>
+            <settings cameraXRot="-11" cameraYRot="75" advancedBoundingBox="true"/>
+        </storeIconRendering>
+    </storeData>
+
+    <base>
+        <filename>i3d/sawmillDelivery.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+        <boughtWithFarmland>true</boughtWithFarmland>
+    </base>
+
+    <placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+            <testArea startNode="testArea1Start" endNode="testArea1End" />
+        </testAreas>
+        <sounds>
+            <place template="smallImp" />
+        </sounds>
+    </placement>
+
+    <clearAreas>
+        <clearArea startNode="clearArea1Start" widthNode="clearArea1Width" heightNode="clearArea1Height"/>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30" >
+        <levelAreas>
+            <levelArea startNode="levelArea1Start" widthNode="levelArea1Width" heightNode="levelArea1Height" />
+        </levelAreas>
+    </leveling>
+
+    <indoorAreas />
+
+    <tipOcclusionUpdateAreas>
+        <tipOcclusionUpdateArea startNode="tipOcclusionUpdateArea1Start" endNode="tipOcclusionUpdateArea1End" />
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+            <updateArea startNode="tipOcclusionUpdateArea1Start" endNode="tipOcclusionUpdateArea1End" />
+        </updateAreas>
+    </ai>
+
+    <infoTrigger triggerNode="infoTrigger"/>
+
+    <hotspots>
+        <hotspot type="PRODUCTION_POINT" linkNode="teleportNode" teleportNode="teleportNode" />
+    </hotspots>
+
+    <productionPoint>
+        <productions sharedThroughputCapacity="false">
+            <production id="delivery" name="%s %s" params="$l10n_fillType_wood|$l10n_delivery" cyclesPerHour="100" costsPerActiveHour="0.5">
+                <inputs>
+                    <input fillType="WOOD" amount="100" />
+                </inputs>
+                <outputs>
+                    <output fillType="WOOD" amount="100" />
+                </outputs>
+            </production>
+        </productions>
+
+        <storage node="sawmillDelivery" isExtension="true" fillLevelSyncThreshold="50" >
+            <capacity fillType="WOOD" capacity="250000" />
+        </storage>
+
+        <sellingStation node="sellingStation" supportsExtension="true" storageRadius="25" hideFromPricesMenu="true">
+            <woodTrigger fillTypes="WOOD" triggerNode="unloadWoodTrigger" autoUnload="true" />
+        </sellingStation>
+
+        <loadingStation node="loadingStation" >
+            <loadTrigger fillTypes="WOOD" triggerNode="loadWoodchipTrigger" fillLitersPerSecond="2500" />
+        </loadingStation>
+
+        <playerTrigger node="playerTrigger" />
+
+        <sounds>
+            <!-- <idle template="carpenterIdle" linkNode="0>" volumeScale="0.5" /> -->
+            <active template="carpenterWork" linkNode="0>" volumeScale="0.5" />
+        </sounds>
+    </productionPoint>
+
+    <triggerMarkers>
+        <triggerMarker node="unloadWoodTriggerMarker" filename="$data/shared/assets/marker/markerIconUnload.i3d" adjustToGround="true" />
+        <triggerMarker node="playerTriggerMarker" filename="$data/shared/assets/marker/markerIconWrench.i3d" adjustToGround="false" />
+
+        <triggerMarker node="warningStripe-loading" />
+    </triggerMarkers>
+
+    <!-- leverage the solar panels customization to provide a rusted patina customization -->
+    <solarPanels>
+        <solarPanelsConfigurations title="$l10n_configuration_visual">
+            <solarPanelsConfiguration name="$l10n_configuration_logPile" isActive="true" >
+                <objectChange node="logPile" visibilityActive="true" visibilityInactive="false" translationActive="-1.456 0.694 -3.827" translationInactive="0 -5 0"  />
+                <objectChange node="playerTrigger" translationActive="0 0 4.7" />
+            </solarPanelsConfiguration>
+            <solarPanelsConfiguration name="%s 01" params="$l10n_configuration_oldBoards" isActive="false" >
+                <objectChange node="oldBoards01" visibilityActive="true" visibilityInactive="false" translationActive="-0.44 0 0" translationInactive="0 -5 0"  />
+                <objectChange node="playerTrigger" translationActive="0 0 4.2" />
+            </solarPanelsConfiguration>
+            <solarPanelsConfiguration name="%s 02" params="$l10n_configuration_oldBoards" isActive="false" >
+                <objectChange node="oldBoards02" visibilityActive="true" visibilityInactive="false" translationActive="-0.44 0 0" translationInactive="0 -5 0"  />
+                <objectChange node="playerTrigger" translationActive="0 0 4.2" />
+            </solarPanelsConfiguration>
+            <solarPanelsConfiguration name="%s 03" params="$l10n_configuration_oldBoards" isActive="false" >
+                <objectChange node="oldBoards03" visibilityActive="true" visibilityInactive="false" translationActive="-0.66 0 0" translationInactive="0 -5 0"  />
+                <objectChange node="playerTrigger" translationActive="0 0 4.2" />
+            </solarPanelsConfiguration>
+            <solarPanelsConfiguration name="%s 04" params="$l10n_configuration_oldBoards" isActive="false" >
+                <objectChange node="oldBoards04" visibilityActive="true" visibilityInactive="false" translationActive="-0.60 0 0" translationInactive="0 -5 0"  />
+                <objectChange node="playerTrigger" translationActive="0 0 4.2" />
+            </solarPanelsConfiguration>
+            <solarPanelsConfiguration name="%s 05" params="$l10n_configuration_oldBoards" isActive="false" >
+                <objectChange node="oldBoards05" visibilityActive="true" visibilityInactive="false" translationActive="-0.60 0 0" translationInactive="0 -5 0"  />
+                <objectChange node="playerTrigger" translationActive="0 0 4.2" />
+            </solarPanelsConfiguration>
+            <solarPanelsConfiguration name="%s 01" params="$l10n_configuration_newBoards" isActive="false" >
+                <objectChange node="newBoards01" visibilityActive="true" visibilityInactive="false" translationActive="0 0 0" translationInactive="0 -5 0"  />
+                <objectChange node="playerTrigger" translationActive="0 0 2.2" />
+            </solarPanelsConfiguration>
+            <solarPanelsConfiguration name="%s 02" params="$l10n_configuration_newBoards" isActive="false" >
+                <objectChange node="newBoards02" visibilityActive="true" visibilityInactive="false" translationActive="0 0 0" translationInactive="0 -5 0"  />
+                <objectChange node="playerTrigger" translationActive="0 0 2.2" />
+            </solarPanelsConfiguration>
+            <solarPanelsConfiguration name="%s 03" params="$l10n_configuration_newBoards" isActive="false" >
+                <objectChange node="newBoards03" visibilityActive="true" visibilityInactive="false" translationActive="0 0 0" translationInactive="0 -5 0"  />
+                <objectChange node="playerTrigger" translationActive="0 0 2.2" />
+            </solarPanelsConfiguration>
+            <solarPanelsConfiguration name="%s 04" params="$l10n_configuration_newBoards" isActive="false" >
+                <objectChange node="newBoards04" visibilityActive="true" visibilityInactive="false" translationActive="0 0 0" translationInactive="0 -5 0"  />
+                <objectChange node="playerTrigger" translationActive="0 0 2.2" />
+            </solarPanelsConfiguration>
+            <solarPanelsConfiguration name="%s 05" params="$l10n_configuration_newBoards" isActive="false" >
+                <objectChange node="newBoards05" visibilityActive="true" visibilityInactive="false" translationActive="0 0 0" translationInactive="0 -5 0"  />
+                <objectChange node="playerTrigger" translationActive="0 0 2.2" />
+            </solarPanelsConfiguration>
+            <solarPanelsConfiguration name="%s 01" params="$l10n_configuration_construction" isActive="false" >
+                <objectChange node="construction01" visibilityActive="true" visibilityInactive="false" translationActive="0 0 0" translationInactive="0 -5 0"  />
+                <objectChange node="playerTrigger" translationActive="0 0 2.65" />
+            </solarPanelsConfiguration>
+            <solarPanelsConfiguration name="%s 02" params="$l10n_configuration_construction" isActive="false" >
+                <objectChange node="construction02" visibilityActive="true" visibilityInactive="false" translationActive="0 0 0" translationInactive="0 -5 0"  />
+                <objectChange node="playerTrigger" translationActive="0 0 2.2" />
+            </solarPanelsConfiguration>
+            <solarPanelsConfiguration name="$l10n_configuration_valueDefault" isActive="false">
+                <objectChange node="sawmillNew" visibilityActive="true" visibilityInactive="false" translationActive="0 0 0" translationInactive="0 -5 0" />
+                <objectChange node="playerTrigger" translationActive="0 0 2.350" />
+            </solarPanelsConfiguration>
+            <solarPanelsConfiguration name="$l10n_configuration_rusted" isActive="false" >
+                <objectChange node="sawmillRusty" visibilityActive="true" visibilityInactive="false" translationActive="0 0 0" translationInactive="0 -5 0"  />
+                <objectChange node="playerTrigger" translationActive="0 0 2.350" />
+            </solarPanelsConfiguration>
+            <solarPanelsConfiguration name="$l10n_configuration_sawhorse" isActive="false">
+                <objectChange node="sawmillSawhorse" visibilityActive="true" visibilityInactive="false" translationActive="0 0 0" translationInactive="0 -5 0"  />
+                <objectChange node="playerTrigger" translationActive="0 0 2.8" />
+            </solarPanelsConfiguration>
+            <solarPanelsConfiguration name="$l10n_configuration_none" isActive="false">
+                <objectChange node="playerTrigger" translationActive="0 0 0" />
+            </solarPanelsConfiguration>
+        </solarPanelsConfigurations>
+    </solarPanels>
+
+    <i3dMappings>
+        <i3dMapping id="sawmillDelivery" node="0>" />
+        <i3dMapping id="sawmillNew" node="0>0|0" />
+        <i3dMapping id="sawmillRusty" node="0>0|1" />
+        <i3dMapping id="sawmillSawhorse" node="0>0|2" />
+        <i3dMapping id="logPile" node="0>0|3" />
+        <i3dMapping id="oldBoards01" node="0>0|4" />
+        <i3dMapping id="oldBoards02" node="0>0|5" />
+        <i3dMapping id="oldBoards03" node="0>0|6" />
+        <i3dMapping id="oldBoards04" node="0>0|7" />
+        <i3dMapping id="oldBoards05" node="0>0|8" />
+        <i3dMapping id="newBoards01" node="0>0|9" />
+        <i3dMapping id="newBoards02" node="0>0|10" />
+        <i3dMapping id="newBoards03" node="0>0|11" />
+        <i3dMapping id="newBoards04" node="0>0|12" />
+        <i3dMapping id="newBoards05" node="0>0|13" />
+        <i3dMapping id="construction01" node="0>0|14" />
+        <i3dMapping id="construction02" node="0>0|15" />
+
+        <i3dMapping id="clearArea1Start" node="0>1|0" />
+        <i3dMapping id="clearArea1Width" node="0>1|0|0" />
+        <i3dMapping id="clearArea1Height" node="0>1|0|1" />
+        <i3dMapping id="levelArea1Start" node="0>2|0" />
+        <i3dMapping id="levelArea1Width" node="0>2|0|0" />
+        <i3dMapping id="levelArea1Height" node="0>2|0|1" />
+        <i3dMapping id="indoorArea1Start" node="0>3|0" />
+        <i3dMapping id="indoorArea1Width" node="0>3|0|0" />
+        <i3dMapping id="indoorArea1Height" node="0>3|0|1" />
+        <i3dMapping id="testArea1Start" node="0>4|0" />
+        <i3dMapping id="testArea1End" node="0>4|0|0" />
+        <i3dMapping id="tipOcclusionUpdateArea1Start" node="0>5|0" />
+        <i3dMapping id="tipOcclusionUpdateArea1End" node="0>5|0|0" />
+
+        <i3dMapping id="infoTrigger" node="0>6|0" />
+        <i3dMapping id="teleportNode" node="0>6|1" />
+        <i3dMapping id="playerTrigger" node="0>6|2" />
+        <i3dMapping id="playerTriggerMarker" node="0>6|2|0" />
+
+        <i3dMapping id="unloadWoodTrigger" node="0>8|0" />
+        <i3dMapping id="unloadWoodPlayerTrigger" node="0>8|1" />
+        <i3dMapping id="unloadWoodPlayerTriggerMarker" node="0>8|2" />
+        <i3dMapping id="unloadWoodTriggerMarker" node="0>8|3" />
+        <i3dMapping id="unloadWoodTriggerAINode" node="0>8|4" />
+        <i3dMapping id="unloadBulkTrigger" node="0>8|6" />
+        <i3dMapping id="unloadPalletTrigger" node="0>8|7" />
+        
+        <i3dMapping id="loadingStation" node="0>9|0|0" />
+        <i3dMapping id="loadWoodchipTrigger" node="0>9|0|0" />
+        <i3dMapping id="loadWoodchipTriggerMarker" node="0>9|0|1" />
+
+        <i3dMapping id="warningStripe-loading" node="0>8|5" />
+        <i3dMapping id="warningStripe-loading-1" node="0>8|5|0" />
+        <i3dMapping id="warningStripe-loading-2" node="0>8|5|1" />
+        <i3dMapping id="warningStripe-loading-3" node="0>8|5|2" />
+        <i3dMapping id="warningStripe-loading-4" node="0>8|5|3" />
+    </i3dMappings>
+</placeable>

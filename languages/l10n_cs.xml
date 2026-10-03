@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <translationContributors/>
+    <texts>
+        <text name="shopItem_industrialSawmill" text="工业锯木厂 (生产)" />
+        <text name="shopItem_industrialSawmillSell" text="工业锯木厂 (出售)" />
+        <text name="shopItem_industrialSawmillBuy" text="工业锯木厂 (购买)" />
+        <text name="shopItem_industrialSawmillWarehouse" text="工业锯木厂 (仓库)" />
+        <text name="shopItem_industrialSawmillAuto" text="工业锯木厂 (生产, 自动)" />
+        <text name="shopItem_industrialSawmillDelivery" text="工业木材配送中心" />
+        <text name="shopItem_industrialExtensionSmall" text="工业扩建 (小)" />
+        <text name="shopItem_industrialExtensionLarge" text="工业扩建 (大)" />
+        
+        <text name="function_woodProductSell" text="在此直接出售木材、托盘木制品和木屑！" />
+        <text name="function_woodProductBuy" text="不想从事林业？在这里购买托盘木制品！" />
+        <text name="function_woodStorageDelivery" text="批量存储和配送木材。" />
+        <text name="function_woodChipDelivery" text="批量存储和配送木屑。" />
+        <text name="function_sawmillExtension" text="增加锯木厂的存储容量。必须放置在锯木厂附近。" />
+        
+        <text name="warning_sawmillTooFar" text="锯木厂扩建必须放置在锯木厂旁边。" />
+        
+        <text name="configuration_visual" text="锯木厂外观" />
+        <text name="configuration_rusted" text="锈迹斑斑但可靠" />
+        <text name="configuration_sawhorse" text="梁锯" />
+        <text name="configuration_logPile" text="原木堆" />
+        <text name="configuration_oldBoards" text="旧木板" />
+        <text name="configuration_newBoards" text="新木板" />
+        <text name="configuration_construction" text="建筑材料" />
+        <text name="configuration_none" text="无装饰" />
+
+        <text name="delivery" text="配送" />
+    </texts>
+</l10n>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <translationContributors/>
+    <texts>
+        <text name="shopItem_industrialSawmill" text="工業用製材所 (生産)" />
+        <text name="shopItem_industrialSawmillSell" text="工業用製材所 (売却)" />
+        <text name="shopItem_industrialSawmillBuy" text="工業用製材所 (購入)" />
+        <text name="shopItem_industrialSawmillWarehouse" text="工業用製材所 (倉庫)" />
+        <text name="shopItem_industrialSawmillAuto" text="工業用製材所 (生産・自動)" />
+        <text name="shopItem_industrialSawmillDelivery" text="工業用木材配送センター" />
+        <text name="shopItem_industrialExtensionSmall" text="工業用拡張施設 (小)" />
+        <text name="shopItem_industrialExtensionLarge" text="工業用拡張施設 (大)" />
+        
+        <text name="function_woodProductSell" text="木材、パレット積み木材製品、ウッドチップを直接販売！" />
+        <text name="function_woodProductBuy" text="林業はしたくない？ここでパレット積み木材製品を購入しよう！" />
+        <text name="function_woodStorageDelivery" text="木材を大量に保管・配送します。" />
+        <text name="function_woodChipDelivery" text="ウッドチップを大量に保管・配送します。" />
+        <text name="function_sawmillExtension" text="製材所の保管容量を増やします。製材所の近くに設置する必要があります。" />
+        
+        <text name="warning_sawmillTooFar" text="製材所拡張施設は製材所の隣に設置する必要があります。" />
+        
+        <text name="configuration_visual" text="製材所の外観" />
+        <text name="configuration_rusted" text="錆びているが頼れる" />
+        <text name="configuration_sawhorse" text="梁用のこぎり" />
+        <text name="configuration_logPile" text="丸太の山" />
+        <text name="configuration_oldBoards" text="古い板材" />
+        <text name="configuration_newBoards" text="新しい板材" />
+        <text name="configuration_construction" text="建築資材" />
+        <text name="configuration_none" text="装飾なし" />
+
+        <text name="delivery" text="配送" />
+    </texts>
+</l10n>

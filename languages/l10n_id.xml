@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <translationContributors/>
+    <texts>
+        <text name="shopItem_industrialSawmill" text="Penggergajian Industri (Produksi)" />
+        <text name="shopItem_industrialSawmillSell" text="Penggergajian Industri (Jual di Sini)" />
+        <text name="shopItem_industrialSawmillBuy" text="Penggergajian Industri (Beli di Sini)" />
+        <text name="shopItem_industrialSawmillWarehouse" text="Penggergajian Industri (Gudang)" />
+        <text name="shopItem_industrialSawmillAuto" text="Penggergajian Industri (Produksi, Otomatis)" />
+        <text name="shopItem_industrialSawmillDelivery" text="Distribusi Kayu Industri" />
+        <text name="shopItem_industrialExtensionSmall" text="Perluasan Industri (Kecil)" />
+        <text name="shopItem_industrialExtensionLarge" text="Perluasan Industri (Besar)" />
+        
+        <text name="function_woodProductSell" text="Jual langsung kayu, produk kayu dalam palet, dan serpihan kayu!" />
+        <text name="function_woodProductBuy" text="Tidak ingin mengurus kehutanan? Beli produk kayu dalam palet di sini!" />
+        <text name="function_woodStorageDelivery" text="Simpan &amp; kirim kayu dalam jumlah besar." />
+        <text name="function_woodChipDelivery" text="Simpan &amp; kirim serpihan kayu dalam jumlah besar." />
+        <text name="function_sawmillExtension" text="Meningkatkan kapasitas penyimpanan penggergajian Anda. Harus ditempatkan di dekat penggergajian." />
+        
+        <text name="warning_sawmillTooFar" text="Perluasan penggergajian harus ditempatkan di sebelah penggergajian." />
+        
+        <text name="configuration_visual" text="Tampilan Penggergajian" />
+        <text name="configuration_rusted" text="Berkarat tapi andal" />
+        <text name="configuration_sawhorse" text="Gergaji balok" />
+        <text name="configuration_logPile" text="Tumpukan kayu gelondongan" />
+        <text name="configuration_oldBoards" text="Papan lama" />
+        <text name="configuration_newBoards" text="Papan baru" />
+        <text name="configuration_construction" text="Bahan bangunan" />
+        <text name="configuration_none" text="Tanpa visual" />
+
+        <text name="delivery" text="Pengiriman" />
+    </texts>
+</l10n>

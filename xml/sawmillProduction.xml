@@ -71,7 +71,7 @@
     </hotspots>
 
     <productionPoint>
-        <productions>
+        <productions sharedThroughputCapacity="false">
             <production id="boards" name="%s (%s)" params="$l10n_fillType_wood|$l10n_fillType_boards" cyclesPerHour="10" costsPerActiveHour="1">
                 <inputs>
                     <input fillType="WOOD" amount="100" />
@@ -156,7 +156,6 @@
                 <spawnPlace startNode="plankSpawn7Start" endNode="plankSpawn7End" fillTypes="PLANKS"/>
                 <spawnPlace startNode="plankSpawn8Start" endNode="plankSpawn8End" fillTypes="PLANKS"/>
                 <spawnPlace startNode="plankSpawn9Start" endNode="plankSpawn9End" fillTypes="PLANKS"/>
-            </spawnPlaces>
         </palletSpawner>
 
         <playerTrigger node="playerTrigger" />

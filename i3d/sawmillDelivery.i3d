@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="sawmillDelivery.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.3"/>
+  </Asset>
+
+  <Files>
+    <File fileId="1" filename="sawmill_default.i3d"/>
+    <File fileId="2" filename="sawmill_rusted.i3d"/>
+    <File fileId="28" filename="textures/warningStripes_green_diffuse.png"/>
+    <File fileId="23" filename="$data/maps/mapEU/textures/props/constructionMaterial_diffuse.png"/>
+    <File fileId="24" filename="$data/maps/mapEU/textures/props/constructionMaterial_normal.png"/>
+    <File fileId="25" filename="$data/maps/mapEU/textures/props/constructionMaterial_specular.png"/>
+    <File fileId="14" filename="$data/maps/mapEU/textures/props/handSawAlpha_diffuse.png"/>
+    <File fileId="15" filename="$data/maps/mapEU/textures/props/handSawAlpha_normal.png"/>
+    <File fileId="16" filename="$data/maps/mapEU/textures/props/handSawAlpha_specular.png"/>
+    <File fileId="11" filename="$data/maps/mapEU/textures/props/handSaw_diffuse.png"/>
+    <File fileId="12" filename="$data/maps/mapEU/textures/props/handSaw_normal.png"/>
+    <File fileId="13" filename="$data/maps/mapEU/textures/props/handSaw_specular.png"/>
+    <File fileId="3" filename="$data/maps/mapEU/textures/props/sawhorse.i3d"/>
+    <File fileId="26" filename="$data/maps/mapUS/textures/props/cratePacking01.i3d"/>
+    <File fileId="18" filename="$data/maps/textures/shared/props/boardStack02/boardStack01.i3d"/>
+    <File fileId="17" filename="$data/maps/textures/shared/props/boardStack02/boardStack02.i3d"/>
+    <File fileId="19" filename="$data/maps/textures/shared/props/boardStackSet_diffuse.png"/>
+    <File fileId="20" filename="$data/maps/textures/shared/props/boardStackSet_normal.png"/>
+    <File fileId="21" filename="$data/maps/textures/shared/props/boardStackSet_specular.png"/>
+    <File fileId="5" filename="$data/placeables/brandless/productionPointsGeneric/shared/logYardStacks_diffuse.png"/>
+    <File fileId="6" filename="$data/placeables/brandless/productionPointsGeneric/shared/logYardStacks_normal.png"/>
+    <File fileId="7" filename="$data/placeables/brandless/productionPointsGeneric/shared/logYardStacks_specular.png"/>
+    <File fileId="8" filename="$data/shaders/placeableShader.xml"/>
+    <File fileId="29" filename="$data/shared/warningStripes_normal.png"/>
+    <File fileId="30" filename="$data/shared/warningStripes_specular.png"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="boardStackSet_mat" materialId="5">
+      <Texture fileId="19"/>
+      <Normalmap fileId="20"/>
+      <Glossmap fileId="21"/>
+    </Material>
+    <Material name="boardStackSet_mat" materialId="6" customShaderId="8">
+      <Texture fileId="19"/>
+      <Normalmap fileId="20"/>
+      <Glossmap fileId="21"/>
+      <CustomParameter name="snowScale" value="0"/>
+    </Material>
+    <Material name="constructionMaterial_mat" materialId="7" customShaderId="8">
+      <Texture fileId="23"/>
+      <Normalmap fileId="24"/>
+      <Glossmap fileId="25"/>
+    </Material>
+    <Material name="handSaw_mat" materialId="8" customShaderId="8">
+      <Texture fileId="11"/>
+      <Normalmap fileId="12"/>
+      <Glossmap fileId="13"/>
+    </Material>
+    <Material name="handSawAlpha_mat" materialId="9" customShaderId="8">
+      <Texture fileId="14"/>
+      <Normalmap fileId="15"/>
+      <Glossmap fileId="16"/>
+    </Material>
+    <Material name="lambert1" materialId="10" diffuseColor="0.494118 0.494118 0.494118 1">
+    </Material>
+    <Material name="lambert1" materialId="11" diffuseColor="0.501961 0.501961 0.501961 1">
+    </Material>
+    <Material name="logYardStacks_mat" materialId="12" customShaderId="8">
+      <Texture fileId="5"/>
+      <Normalmap fileId="6"/>
+      <Glossmap fileId="7"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="13" diffuseColor="0 1 1 1">
+    </Material>
+    <Material name="UnnamedMaterial" materialId="14" diffuseColor="1 1 1 1">
+    </Material>
+    <Material name="warningStripesGreen_mat" materialId="15">
+      <Texture fileId="28"/>
+      <Normalmap fileId="29"/>
+      <Glossmap fileId="30"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="sawmillDelivery.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="sawmillDelivery" nodeId="53">
+      <TransformGroup name="visuals" nodeId="54">
+        <ReferenceNode name="sawmill_default" rotation="-180 0 -180" visibility="false" referenceId="1" nodeId="59"/>
+        <ReferenceNode name="sawmill_rusted" rotation="-180 0 -180" visibility="false" referenceId="2" nodeId="65"/>
+        <TransformGroup name="sawhorseLogSaw_PREFAB" lockedgroup="true" rotation="-0 -90 0" visibility="false" nodeId="67">
+          <ReferenceNode name="sawhorse" translation="-1.19374 3.8147e-06 -3.23053e-08" rotation="-1.11572e-12 -0 3.39259e-14" scale="0.75 0.75 0.75" referenceId="3" nodeId="73"/>
+          <Shape name="log01" lockedgroup="true" translation="-2.08012 0.925158 -0.000654854" rotation="0.00029153 -90 -0.000270806" scale="0.5 0.5 0.5" shapeId="1" static="true" collisionFilterMask="0xfffffbff" clipDistance="100" nodeId="78" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="11" weatherPreventMask="0x408">
+            <Shape name="visual" shapeId="2" clipDistance="100" nodeId="79" castsShadows="true" receiveShadows="true" materialIds="12"/>
+          </Shape>
+          <TransformGroup name="handSaw02" lockedgroup="true" translation="-2.07938 1.09279 0.0298565" rotation="180 -1.53679e-05 -146.801" scale="1.5 1.5 1.5" nodeId="80" weatherPreventMask="0x408">
+            <TransformGroup name="visual_lod" lodDistance="0 10" lodBlending="false" clipDistance="75" nodeId="81">
+              <Shape name="LOD0" shapeId="3" nodeId="82" castsShadows="true" receiveShadows="true" materialIds="8">
+                <Shape name="alpha" translation="-0.689119 -0.106442 -0.001079" shapeId="4" nodeId="83" castsShadows="true" receiveShadows="true" materialIds="9"/>
+              </Shape>
+              <Shape name="LOD1" shapeId="5" nodeId="84" castsShadows="true" receiveShadows="true" materialIds="8"/>
+            </TransformGroup>
+            <Shape name="collision" shapeId="6" static="true" collisionFilterMask="0xfffffbff" nodeId="85" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="11"/>
+          </TransformGroup>
+          <ReferenceNode name="sawhorse" translation="1.10674 3.8147e-06 3.49828e-08" rotation="-1.11572e-12 -0 3.39259e-14" scale="0.75 0.75 0.75" referenceId="3" nodeId="86"/>
+        </TransformGroup>
+        <TransformGroup name="logPile_PREFAB" lockedgroup="true" translation="-1.456 0.694253 -3.82657" nodeId="91">
+          <Shape name="log01" lockedgroup="true" translation="-0.610154 -0.506114 0.491526" scale="0.875 0.875 0.875" shapeId="7" static="true" collisionFilterMask="0xfffffbff" clipDistance="100" nodeId="92" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="11">
+            <Shape name="visual" shapeId="8" clipDistance="100" nodeId="93" castsShadows="true" receiveShadows="true" materialIds="12"/>
+          </Shape>
+          <Shape name="logPile02" lockedgroup="true" translation="0.30952 -0.71208 -0.0217285" shapeId="9" static="true" collisionFilterMask="0xfffffbff" clipDistance="100" nodeId="94" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="11">
+            <Shape name="visual" shapeId="10" clipDistance="250" nodeId="95" castsShadows="true" receiveShadows="true" materialIds="12"/>
+          </Shape>
+          <Shape name="logPile02" lockedgroup="true" translation="1.48351 -0.748531 7.59833" shapeId="11" static="true" collisionFilterMask="0xfffffbff" clipDistance="100" nodeId="96" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="11">
+            <Shape name="visual" translation="0.120542 3.33067e-16 -1.16415e-09" shapeId="12" clipDistance="250" nodeId="97" castsShadows="true" receiveShadows="true" materialIds="12"/>
+          </Shape>
+          <Shape name="logPile02" lockedgroup="true" translation="0.858673 0.726073 7.61128" shapeId="13" static="true" collisionFilterMask="0xfffffbff" clipDistance="100" nodeId="98" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="11">
+            <Shape name="visual" shapeId="14" clipDistance="250" nodeId="99" castsShadows="true" receiveShadows="true" materialIds="12"/>
+          </Shape>
+        </TransformGroup>
+        <TransformGroup name="boardStackOld01_PREFAB" lockedgroup="true" translation="-0.44 1.55621e-07 1.45007e-07" rotation="1.00179e-05 90 -1.00179e-05" visibility="false" nodeId="100">
+          <ReferenceNode name="boardStack02" translation="0.0744019 0.0613518 -0.20726" scale="1.5 1.5 1.5" referenceId="17" nodeId="106"/>
+        </TransformGroup>
+        <TransformGroup name="boardStackOld02b_PREFAB" lockedgroup="true" translation="-0.44 0 0" rotation="0 90 -2.23275e-12" visibility="false" nodeId="111">
+          <ReferenceNode name="boardStack02" translation="0.14917 0.450256 0.0941772" scale="1.5 1.5 1.5" referenceId="17" nodeId="112"/>
+          <ReferenceNode name="boardStack01" translation="0.271186 0.0820618 0.0730439" rotation="-3.26111e-12 -2.91494 -4.07638e-12" scale="1.5 1.5 1.5" referenceId="18" nodeId="121"/>
+        </TransformGroup>
+        <TransformGroup name="boardStackOld03d_PREFAB" lockedgroup="true" translation="-0.66 0 4.99151e-08" rotation="0 90 0" visibility="false" nodeId="126">
+          <ReferenceNode name="boardStack02" translation="3.62396e-05 0 6.10352e-05" scale="1.5 1 1.5" referenceId="17" nodeId="127"/>
+          <ReferenceNode name="boardStack01" translation="0.28743 1.25249 0.195679" rotation="180 -3.7566e-05 -180" scale="1.5 1.5 1.5" referenceId="18" nodeId="132"/>
+          <ReferenceNode name="boardStack02" translation="0.28743 0.4972 0.195679" rotation="180 -3.7566e-05 -180" scale="1.5 1.5 1.5" referenceId="17" nodeId="137"/>
+        </TransformGroup>
+        <TransformGroup name="boardStackOld04a_PREFAB" lockedgroup="true" translation="-0.6 0 0" rotation="0 90 0" visibility="false" nodeId="142">
+          <ReferenceNode name="boardStack02" translation="4.57764e-05 1.59572 6.10352e-05" rotation="0 -2.27673e-06 0" scale="1.5 1.5 1.5" referenceId="17" nodeId="143"/>
+          <ReferenceNode name="boardStack02" translation="4.57764e-05 0.839519 6.10352e-05" rotation="0 -2.27673e-06 0" scale="1.5 1.5 1.5" referenceId="17" nodeId="148"/>
+          <ReferenceNode name="boardStack01" translation="0.28743 0.997936 0.195694" rotation="-180 -4.09811e-05 180" scale="1.5 1.5 1.5" referenceId="18" nodeId="153"/>
+          <ReferenceNode name="boardStack02" translation="1.52588e-05 0.07827 3.05176e-05" rotation="5.42815e-13 -0 0" scale="1.5 1.5 1.5" referenceId="17" nodeId="158"/>
+        </TransformGroup>
+        <TransformGroup name="boardStackOld05_PREFAB" lockedgroup="true" translation="-0.6 0 0" rotation="0 90 -3.65812e-07" visibility="false" nodeId="163">
+          <ReferenceNode name="boardStack01" translation="0.287338 2.99606 0.195694" rotation="180 -3.64277e-05 -180" scale="1.5 1.5 1.5" referenceId="18" nodeId="164"/>
+          <ReferenceNode name="boardStack02" translation="0.00126654 2.247 0.1745" rotation="180 -1.59187 180" scale="1.5 1.5 1.5" referenceId="17" nodeId="169"/>
+          <ReferenceNode name="boardStack02" translation="4.57764e-05 1.50028 6.10352e-05" rotation="0 -2.27673e-06 0" scale="1.5 1.5 1.5" referenceId="17" nodeId="174"/>
+          <ReferenceNode name="boardStack02" translation="4.57764e-05 0.75 6.10352e-05" rotation="0 -2.27673e-06 0" scale="1.5 1.5 1.5" referenceId="17" nodeId="179"/>
+          <ReferenceNode name="boardStack02" translation="1.52588e-05 0 6.10352e-05" scale="1.5 1.5 1.5" referenceId="17" nodeId="184"/>
+        </TransformGroup>
+        <TransformGroup name="boardStackMedium02a_PREFAB" lockedgroup="true" translation="-4.57764e-05 0 0.000106812" rotation="2.44266e-12 90 0" visibility="false" nodeId="189">
+          <Shape name="boardStackMedium" lockedgroup="true" translation="-5.72205e-06 0 0" rotation="-5.21531e-08 4.26887e-07 -3.11535e-07" shapeId="15" clipDistance="80" nodeId="190" castsShadows="true" receiveShadows="true" materialIds="6">
+            <Shape name="col" translation="-7.62939e-08 0 0.0172101" shapeId="16" visibility="false" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="191" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="10"/>
+          </Shape>
+          <Shape name="boardStacksTiny" lockedgroup="true" translation="-0.0214748 0.406052 -0.0436096" rotation="180 -4.88501 -180" shapeId="17" clipDistance="30" nodeId="192" castsShadows="true" receiveShadows="true" materialIds="6">
+            <Shape name="col" shapeId="18" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="193" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="11"/>
+          </Shape>
+        </TransformGroup>
+        <TransformGroup name="barStackMedium01_PREFAB" lockedgroup="true" rotation="1.27222e-14 90 0" visibility="false" nodeId="194">
+          <Shape name="barStackMedium" lockedgroup="true" translation="1.52588e-05 0 0" rotation="0 1.70755e-06 0" shapeId="19" clipDistance="80" nodeId="195" castsShadows="true" receiveShadows="true" materialIds="5">
+            <Shape name="col" translation="-0.00778351 0 1.14601e-06" shapeId="20" visibility="false" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="196" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="10"/>
+          </Shape>
+        </TransformGroup>
+        <TransformGroup name="boardBarStackLarge01_PREFAB" lockedgroup="true" translation="0 0 1.52588e-05" rotation="-2.22639e-14 -90 0" visibility="false" nodeId="197">
+          <Shape name="boardBarStackLarge" lockedgroup="true" translation="1.52588e-05 0 0" rotation="-3.18055e-15 1.70755e-06 0" shapeId="21" clipDistance="80" nodeId="198" castsShadows="true" receiveShadows="true" materialIds="5">
+            <Shape name="col" shapeId="22" visibility="false" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="199" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="10"/>
+          </Shape>
+        </TransformGroup>
+        <TransformGroup name="barStackMedium02_PREFAB" lockedgroup="true" rotation="-5.00896e-06 -90 0" visibility="false" nodeId="200">
+          <Shape name="barStackMedium" lockedgroup="true" translation="0 0 -1.52588e-05" rotation="-2.03555e-13 -0 -1.22133e-12" shapeId="19" clipDistance="80" nodeId="201" castsShadows="true" receiveShadows="true" materialIds="5">
+            <Shape name="col" translation="-0.00778351 0 1.14601e-06" shapeId="20" visibility="false" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="202" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="10"/>
+          </Shape>
+          <Shape name="barStackMedium" lockedgroup="true" translation="-0.0833588 0.916298 -0.00738525" rotation="180 -6.83019e-06 180" shapeId="19" clipDistance="80" nodeId="203" castsShadows="true" receiveShadows="true" materialIds="5">
+            <Shape name="col" translation="-0.00778351 0 1.14601e-06" shapeId="20" visibility="false" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="204" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="10"/>
+          </Shape>
+        </TransformGroup>
+        <TransformGroup name="barStackBig02_PREFAB" lockedgroup="true" rotation="-0 90 0" visibility="false" nodeId="205">
+          <Shape name="barStackMedium" lockedgroup="true" translation="-3.05176e-05 0 0" rotation="-4.07111e-13 1.70755e-06 -8.14222e-13" shapeId="19" clipDistance="80" nodeId="206" castsShadows="true" receiveShadows="true" materialIds="5">
+            <Shape name="col" translation="-0.00778351 0 1.14601e-06" shapeId="20" visibility="false" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="207" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="10"/>
+          </Shape>
+          <Shape name="boardBarStackLarge" lockedgroup="true" translation="0.0439911 0.916306 0.0367126" rotation="5.00896e-06 -8.53774e-06 -5.00896e-06" shapeId="21" clipDistance="80" nodeId="208" castsShadows="true" receiveShadows="true" materialIds="5">
+            <Shape name="col" shapeId="22" visibility="false" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="209" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="10"/>
+          </Shape>
+        </TransformGroup>
+        <TransformGroup name="constructionMaterial12" lockedgroup="true" rotation="-0 90 0" visibility="false" nodeId="210">
+          <TransformGroup name="visual_lod" rotation="-0 -90 0" nodeId="211">
+            <Shape name="LOD0" rotation="-0 90 0" shapeId="23" nodeId="212" castsShadows="true" receiveShadows="true" materialIds="7"/>
+            <Shape name="LOD1" rotation="-0 90 0" shapeId="24" nodeId="213" castsShadows="true" receiveShadows="true" materialIds="7"/>
+          </TransformGroup>
+          <Shape name="col" shapeId="25" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="214" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="11"/>
+        </TransformGroup>
+        <ReferenceNode name="cratePacking01" rotation="-0 90 0" visibility="false" referenceId="26" nodeId="220"/>
+        <Shape name="plane" translation="-0.85 0 0" scale="3 1 6" shapeId="26" visibility="false" nodeId="225" castsShadows="false" receiveShadows="false" distanceBlending="false" doubleSided="true" materialIds="14"/>
+      </TransformGroup>
+      <TransformGroup name="clearAreas" nodeId="226">
+        <TransformGroup name="clearArea1Start" translation="-1 0 -6" nodeId="227">
+          <TransformGroup name="clearArea1Width" translation="0 0 12" nodeId="228"/>
+          <TransformGroup name="clearArea1Height" translation="8.5 0 0" nodeId="229"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="levelAreas" nodeId="230">
+        <TransformGroup name="levelArea1Start" translation="-2.5 0 -3" nodeId="231">
+          <TransformGroup name="levelArea1Width" translation="0 0 6" nodeId="232"/>
+          <TransformGroup name="levelArea1Height" translation="3.25 0 0" nodeId="233"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="indoorAreas" nodeId="234">
+        <TransformGroup name="indoorArea1Start" translation="-0.5 0 -2" nodeId="235">
+          <TransformGroup name="indoorArea1Width" translation="0 0 4" nodeId="236"/>
+          <TransformGroup name="indoorArea1Height" translation="1 0 0" nodeId="237"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="testAreas" nodeId="238">
+        <TransformGroup name="testArea1Start" translation="-2.5 0 -6" nodeId="239">
+          <TransformGroup name="testArea1End" translation="9 2 12" nodeId="240"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="tipOcclusionUpdateAreas" nodeId="241">
+        <TransformGroup name="tipOcclusionUpdateArea1Start" translation="-2.5 0 -6" nodeId="242">
+          <TransformGroup name="tipOcclusionUpdateArea1End" translation="10 0 12" nodeId="243"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="triggers" nodeId="244">
+        <Shape name="infoTrigger" translation="1 0 0" scale="0.45 0.6 0.4" shapeId="27" visibility="false" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" nodeId="245" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="10"/>
+        <TransformGroup name="teleportNode" translation="-2.37826 -1.44772 0" nodeId="246"/>
+        <Shape name="playerTrigger" translation="0 0 4.7" shapeId="28" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" clipDistance="600" nodeId="247" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="10">
+          <TransformGroup name="playerTriggerMarker" translation="-6.10352e-07 0.2 -3.05176e-07" scale="0.7 0.7 0.7" nodeId="248"/>
+        </Shape>
+      </TransformGroup>
+      <TransformGroup name="collisions" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" nodeId="249"/>
+      <TransformGroup name="sellingStation" translation="5.26166 0 0" nodeId="250">
+        <Shape name="unloadWoodTrigger" translation="-1.22545 0.0527426 0" shapeId="29" visibility="false" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000800" objectMask="0x1000000" nodeId="251" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="10"/>
+        <TransformGroup name="removedWoodPlayerTrigger" translation="-5.26166 0 0" nodeId="270"/>
+        <TransformGroup name="unloadWoodPlayerTriggerMarker" translation="-5 0.2 5.17205" nodeId="253"/>
+        <TransformGroup name="unloadWoodTriggerMarker" translation="-1.3 0 0" nodeId="254"/>
+        <TransformGroup name="unloadWoodTriggerAINode" translation="-1.3 1.51833e-07 6.39083e-08" rotation="0 -5.00896e-06 0" nodeId="255"/>
+        <TransformGroup name="warningStripeGroup-wood" translation="-1.3 0 0" nodeId="256">
+          <Shape name="warningStripe" translation="3 0 5.5" shapeId="30" nodeId="257" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="15"/>
+          <Shape name="warningStripe" translation="-3 0 5.5" shapeId="31" nodeId="258" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="15"/>
+          <Shape name="warningStripe" translation="3 0 -5.5" shapeId="32" nodeId="259" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="15"/>
+          <Shape name="warningStripe" translation="-3 0 -5.5" shapeId="33" nodeId="260" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="15"/>
+        </TransformGroup>
+        <Shape name="unloadBulkTrigger" translation="-1.28594 0 0" shapeId="34" visibility="false" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" nodeId="261" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="10"/>
+        <Shape name="unloadPalletTrigger" translation="-1.3 0 0.337722" rotation="-0 90 0" shapeId="35" visibility="false" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x10000" nodeId="262" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="10"/>
+        <Shape name="plane" translation="-1.3 0 0" scale="6.6 1 11.6" shapeId="26" visibility="false" nodeId="263" castsShadows="false" receiveShadows="false" distanceBlending="false" doubleSided="true" materialIds="13"/>
+      </TransformGroup>
+      <TransformGroup name="production" nodeId="264">
+        <TransformGroup name="woodchipLoad" nodeId="265">
+          <Shape name="loadWoodchipTrigger" translation="0 0.965296 -3.36491" scale="0.5 0.5 0.5" shapeId="36" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000000" objectMask="0x1000000" nodeId="266" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="10"/>
+          <TransformGroup name="loadWoodchipTriggerMarker" translation="0 0.657748 -3.25883" nodeId="267"/>
+        </TransformGroup>
+      </TransformGroup>
+    </TransformGroup>
+  </Scene>
+
+</i3D>

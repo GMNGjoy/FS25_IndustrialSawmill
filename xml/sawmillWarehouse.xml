@@ -71,7 +71,7 @@
         <unloadTrigger fillTypes="WOODCHIPS" priceScale="1.5" exactFillRootNode="unloadBulkTrigger" aiNode="unloadWoodTriggerAINode" />
         <baleTrigger fillTypes="WOODCHIPS" priceScale="1.5" deleteLitersPerSecond="10000" triggerNode="unloadBaleTrigger" />
         <woodTrigger fillTypes="WOOD" priceScale="1.5" triggerNode="unloadWoodTrigger" activationTriggerNode="unloadWoodPlayerTrigger" />
-        <palletTrigger fillTypes="BOARDS PLANKS WOODBEAM WOODCHIPS PREFABWALL" priceScale="1.25" triggerNode="unloadPalletTrigger" />
+        <palletTrigger fillTypes="BOARDS PLANKS WOODBEAM WOODCHIPS PREFABWALL FURNITURE" priceScale="1.25" triggerNode="unloadPalletTrigger" />
     
         <fillType name="WOOD"      priceScale="1.5" supportsGreatDemand="true" disablePriceDrop="false" />
         <fillType name="WOODCHIPS" priceScale="1.5" supportsGreatDemand="true" disablePriceDrop="false" />
@@ -79,6 +79,7 @@
         <fillType name="BOARDS"    priceScale="1.25" supportsGreatDemand="true" disablePriceDrop="false" />
         <fillType name="PLANKS"    priceScale="1.25" supportsGreatDemand="true" disablePriceDrop="false" />
         <fillType name="PREFABWALL"    priceScale="1.25" supportsGreatDemand="true" disablePriceDrop="false" />
+        <fillType name="FURNITURE"    priceScale="1.25" supportsGreatDemand="true" disablePriceDrop="false" />
     </sellingStation>
 
     <palletBuyingStation triggerNode="buyPlayerTrigger">
@@ -87,6 +88,7 @@
         <fillType name="WOODBEAM"    priceScale="0.7" />
         <fillType name="WOODCHIPS"   priceScale="0.7" />
         <fillType name="PREFABWALL"  priceScale="0.7" />
+        <fillType name="FURNITURE"  priceScale="0.7" />
 
         <palletSpawner>
             <spawnPlaces>

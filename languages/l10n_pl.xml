@@ -8,13 +8,27 @@
         <text name="shopItem_industrialSawmillSell" text="Tartak przemysłowy (Sprzedaj tutaj)" />
         <text name="shopItem_industrialSawmillBuy" text="Tartak przemysłowy (Kup tutaj)" />
         <text name="shopItem_industrialSawmillWarehouse" text="Tartak przemysłowy (Magazyn)" />
-		<text name="shopItem_industrialSawmillAuto" text="Tartak przemysłowy (Produkcja, Auto)" />
-           
+        <text name="shopItem_industrialSawmillAuto" text="Tartak przemysłowy (Produkcja, Auto)" />
+        <text name="shopItem_industrialSawmillDelivery" text="Przemysłowa dystrybucja drewna" />
+        <text name="shopItem_industrialExtensionSmall" text="Rozbudowa przemysłowa (Mała)" />
+        <text name="shopItem_industrialExtensionLarge" text="Rozbudowa przemysłowa (Duża)" />
+        
         <text name="function_woodProductSell" text="Sprzedawaj bezpośrednio drewno, drewniane produkty na paletach i zrębki!" />
         <text name="function_woodProductBuy" text="Nie chcesz zajmować się leśnictwem? Kup tutaj drewniane produkty na paletach!" />
+        <text name="function_woodStorageDelivery" text="Przechowuj &amp; dostarczaj drewno luzem." />
+        <text name="function_woodChipDelivery" text="Przechowuj &amp; dostarczaj zrębki luzem." />
+        <text name="function_sawmillExtension" text="Zwiększa pojemność magazynową tartaku. Musi być umieszczona w pobliżu tartaku." />
+        
+        <text name="warning_sawmillTooFar" text="Rozbudowa tartaku musi zostać umieszczona obok tartaku." />
         
         <text name="configuration_visual" text="Wizualizacja tartaku" />
         <text name="configuration_rusted" text="Zardzewiały, ale niezawodny" />
+        <text name="configuration_sawhorse" text="Piła do belek" />
+        <text name="configuration_logPile" text="Stos kłód" />
+        <text name="configuration_oldBoards" text="Stare deski" />
+        <text name="configuration_newBoards" text="Nowe deski" />
+        <text name="configuration_construction" text="Materiały budowlane" />
+        <text name="configuration_none" text="Brak wizualizacji" />
 
         <text name="delivery" text="Dostawa" />
     </texts>

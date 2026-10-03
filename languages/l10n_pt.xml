@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <translationContributors/>
+    <texts>
+        <text name="shopItem_industrialSawmill" text="Serração industrial (Produção)" />
+        <text name="shopItem_industrialSawmillSell" text="Serração industrial (Vender aqui)" />
+        <text name="shopItem_industrialSawmillBuy" text="Serração industrial (Comprar aqui)" />
+        <text name="shopItem_industrialSawmillWarehouse" text="Serração industrial (Armazém)" />
+        <text name="shopItem_industrialSawmillAuto" text="Serração industrial (Produção, Auto)" />
+        <text name="shopItem_industrialSawmillDelivery" text="Distribuição industrial de madeira" />
+        <text name="shopItem_industrialExtensionSmall" text="Extensão industrial (Pequena)" />
+        <text name="shopItem_industrialExtensionLarge" text="Extensão industrial (Grande)" />
+        
+        <text name="function_woodProductSell" text="Venda diretamente madeira, produtos de madeira em paletes e estilha de madeira!" />
+        <text name="function_woodProductBuy" text="Não quer dedicar-se à silvicultura? Compre aqui produtos de madeira em paletes!" />
+        <text name="function_woodStorageDelivery" text="Armazene &amp; entregue madeira a granel." />
+        <text name="function_woodChipDelivery" text="Armazene &amp; entregue estilha de madeira a granel." />
+        <text name="function_sawmillExtension" text="Aumenta a capacidade de armazenamento da sua serração. Tem de ser colocada perto de uma serração." />
+        
+        <text name="warning_sawmillTooFar" text="Uma extensão de serração tem de ser colocada junto a uma serração." />
+        
+        <text name="configuration_visual" text="Aspeto da serração" />
+        <text name="configuration_rusted" text="Enferrujada mas fiável" />
+        <text name="configuration_sawhorse" text="Serra de vigas" />
+        <text name="configuration_logPile" text="Pilha de toros" />
+        <text name="configuration_oldBoards" text="Tábuas velhas" />
+        <text name="configuration_newBoards" text="Tábuas novas" />
+        <text name="configuration_construction" text="Materiais de construção" />
+        <text name="configuration_none" text="Sem visual" />
+
+        <text name="delivery" text="Entrega" />
+    </texts>
+</l10n>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <translationContributors/>
+    <texts>
+        <text name="shopItem_industrialSawmill" text="Industriellt sågverk (Produktion)" />
+        <text name="shopItem_industrialSawmillSell" text="Industriellt sågverk (Sälj här)" />
+        <text name="shopItem_industrialSawmillBuy" text="Industriellt sågverk (Köp här)" />
+        <text name="shopItem_industrialSawmillWarehouse" text="Industriellt sågverk (Lager)" />
+        <text name="shopItem_industrialSawmillAuto" text="Industriellt sågverk (Produktion, Auto)" />
+        <text name="shopItem_industrialSawmillDelivery" text="Industriell virkesdistribution" />
+        <text name="shopItem_industrialExtensionSmall" text="Industriell utbyggnad (Liten)" />
+        <text name="shopItem_industrialExtensionLarge" text="Industriell utbyggnad (Stor)" />
+        
+        <text name="function_woodProductSell" text="Sälj virke, träprodukter på pall och flis direkt!" />
+        <text name="function_woodProductBuy" text="Inget sug efter skogsbruk? Köp träprodukter på pall här!" />
+        <text name="function_woodStorageDelivery" text="Lagra &amp; leverera virke i bulk." />
+        <text name="function_woodChipDelivery" text="Lagra &amp; leverera flis i bulk." />
+        <text name="function_sawmillExtension" text="Ökar lagringskapaciteten för ditt sågverk. Måste placeras nära ett sågverk." />
+        
+        <text name="warning_sawmillTooFar" text="En sågverksutbyggnad måste placeras bredvid ett sågverk." />
+        
+        <text name="configuration_visual" text="Sågverkets utseende" />
+        <text name="configuration_rusted" text="Rostig men pålitlig" />
+        <text name="configuration_sawhorse" text="Balksåg" />
+        <text name="configuration_logPile" text="Timmerhög" />
+        <text name="configuration_oldBoards" text="Gamla brädor" />
+        <text name="configuration_newBoards" text="Nya brädor" />
+        <text name="configuration_construction" text="Byggmaterial" />
+        <text name="configuration_none" text="Ingen dekoration" />
+
+        <text name="delivery" text="Leverans" />
+    </texts>
+</l10n>

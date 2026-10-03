@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <translationContributors/>
+    <texts>
+        <text name="shopItem_industrialSawmill" text="Промислова лісопилка (Виробництво)" />
+        <text name="shopItem_industrialSawmillSell" text="Промислова лісопилка (Продаж)" />
+        <text name="shopItem_industrialSawmillBuy" text="Промислова лісопилка (Купівля)" />
+        <text name="shopItem_industrialSawmillWarehouse" text="Промислова лісопилка (Склад)" />
+        <text name="shopItem_industrialSawmillAuto" text="Промислова лісопилка (Виробництво, Авто)" />
+        <text name="shopItem_industrialSawmillDelivery" text="Промисловий розподіл деревини" />
+        <text name="shopItem_industrialExtensionSmall" text="Промислове розширення (Мале)" />
+        <text name="shopItem_industrialExtensionLarge" text="Промислове розширення (Велике)" />
+        
+        <text name="function_woodProductSell" text="Продавайте напряму деревину, вироби з дерева на піддонах і тріску!" />
+        <text name="function_woodProductBuy" text="Не хочете займатися лісозаготівлею? Купуйте тут вироби з дерева на піддонах!" />
+        <text name="function_woodStorageDelivery" text="Зберігання &amp; доставка деревини навалом." />
+        <text name="function_woodChipDelivery" text="Зберігання &amp; доставка тріски навалом." />
+        <text name="function_sawmillExtension" text="Збільшує місткість складу вашої лісопилки. Потрібно розміщувати поруч із лісопилкою." />
+        
+        <text name="warning_sawmillTooFar" text="Розширення лісопилки потрібно розмістити поруч із лісопилкою." />
+        
+        <text name="configuration_visual" text="Зовнішній вигляд лісопилки" />
+        <text name="configuration_rusted" text="Іржава, але надійна" />
+        <text name="configuration_sawhorse" text="Брусова пилка" />
+        <text name="configuration_logPile" text="Штабель колод" />
+        <text name="configuration_oldBoards" text="Старі дошки" />
+        <text name="configuration_newBoards" text="Нові дошки" />
+        <text name="configuration_construction" text="Будматеріали" />
+        <text name="configuration_none" text="Без декору" />
+
+        <text name="delivery" text="Доставка" />
+    </texts>
+</l10n>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <translationContributors/>
+    <texts>
+        <text name="shopItem_industrialSawmill" text="Industrielt savværk (Produktion)" />
+        <text name="shopItem_industrialSawmillSell" text="Industrielt savværk (Sælg her)" />
+        <text name="shopItem_industrialSawmillBuy" text="Industrielt savværk (Køb her)" />
+        <text name="shopItem_industrialSawmillWarehouse" text="Industrielt savværk (Lager)" />
+        <text name="shopItem_industrialSawmillAuto" text="Industrielt savværk (Produktion, Auto)" />
+        <text name="shopItem_industrialSawmillDelivery" text="Industriel tømmerdistribution" />
+        <text name="shopItem_industrialExtensionSmall" text="Industriel udvidelse (Lille)" />
+        <text name="shopItem_industrialExtensionLarge" text="Industriel udvidelse (Stor)" />
+        
+        <text name="function_woodProductSell" text="Sælg træ, træprodukter på paller og træflis direkte!" />
+        <text name="function_woodProductBuy" text="Har du ikke lyst til skovbrug? Køb træprodukter på paller her!" />
+        <text name="function_woodStorageDelivery" text="Opbevar &amp; lever træ i bulk." />
+        <text name="function_woodChipDelivery" text="Opbevar &amp; lever træflis i bulk." />
+        <text name="function_sawmillExtension" text="Øger lagerkapaciteten på dit savværk. Skal placeres nær et savværk." />
+        
+        <text name="warning_sawmillTooFar" text="En savværksudvidelse skal placeres ved siden af et savværk." />
+        
+        <text name="configuration_visual" text="Savværkets udseende" />
+        <text name="configuration_rusted" text="Rusten, men pålidelig" />
+        <text name="configuration_sawhorse" text="Bjælkesav" />
+        <text name="configuration_logPile" text="Bunke af træstammer" />
+        <text name="configuration_oldBoards" text="Gamle brædder" />
+        <text name="configuration_newBoards" text="Nye brædder" />
+        <text name="configuration_construction" text="Byggematerialer" />
+        <text name="configuration_none" text="Ingen dekoration" />
+
+        <text name="delivery" text="Levering" />
+    </texts>
+</l10n>

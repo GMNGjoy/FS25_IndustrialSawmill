@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="woodchipDelivery.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.13"/>
+  </Asset>
+
+  <Files>
+    <File fileId="1" filename="textures/plasticBox_grey_diffuse.dds"/>
+    <File fileId="2" filename="textures/plasticBox_normal.dds"/>
+    <File fileId="3" filename="textures/plasticBox_specular.dds"/>
+    <File fileId="12" filename="textures/warningStripes_green_diffuse.png"/>
+    <File fileId="4" filename="$data/shaders/buildingShader.xml"/>
+    <File fileId="13" filename="$data/shared/warningStripes_normal.png"/>
+    <File fileId="14" filename="$data/shared/warningStripes_specular.png"/>
+    <File fileId="11" filename="$dataS/menu/hud/fillTypes/hud_fill_woodChips.png"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="default" materialId="5" customShaderId="4">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+    </Material>
+    <Material name="hud_fill_woodChips_mat" materialId="6">
+      <Texture fileId="11"/>
+    </Material>
+    <Material name="lambert1" materialId="7" diffuseColor="0.494118 0.494118 0.494118 1">
+    </Material>
+    <Material name="warningStripesGreen_mat" materialId="8">
+      <Texture fileId="12"/>
+      <Normalmap fileId="13"/>
+      <Glossmap fileId="14"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="woodchipDelivery.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="woodchipDelivery" nodeId="22">
+      <TransformGroup name="visuals" nodeId="23">
+        <Shape name="plasticBox_snow" translation="0 -3.8667e-07 0" rotation="90 -0 0" shapeId="1" clipDistance="250" nodeId="24" castsShadows="true" receiveShadows="true" materialIds="5">
+          <Shape name="object_col" rotation="-90 -0 0" shapeId="2" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" nodeId="25" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="7"/>
+          <Shape name="iconWoodChipsDecal" translation="-0.215483 0.951387 -0.785014" rotation="3.39259e-13 6.33996e-05 -5.54257e-12" scale="0.3 0.3 0.3" shapeId="3" clipDistance="100" nodeId="26" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="6"/>
+          <Shape name="iconWoodChipsDecal" translation="0.211938 -0.951573 -0.785015" rotation="-3.39259e-13 5.00896e-06 -180" scale="0.3 0.3 0.3" shapeId="3" clipDistance="100" nodeId="27" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="6"/>
+          <Shape name="doublefillVolume" translation="-0.00018976 -0.000184059 1.61033e-11" rotation="-90 -0 0" scale="0.96 1 1.04" shapeId="4" nodeId="28" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="7"/>
+        </Shape>
+      </TransformGroup>
+      <TransformGroup name="clearAreas" nodeId="29">
+        <TransformGroup name="clearArea1Start" translation="1 0 1" rotation="0 180 0" nodeId="30">
+          <TransformGroup name="clearArea1Width" translation="0 0 2" nodeId="31"/>
+          <TransformGroup name="clearArea1Height" translation="2 0 0" nodeId="32"/>
+        </TransformGroup>
+        <TransformGroup name="clearArea2Start" translation="-0.5 0 2.5" rotation="0 180 0" nodeId="232">
+          <TransformGroup name="clearArea2Width" translation="0 0 5" nodeId="233"/>
+          <TransformGroup name="clearArea2Height" translation="4.5 0 0" nodeId="234"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="levelAreas" nodeId="33">
+        <TransformGroup name="levelArea1Start" translation="-1 0 -1" nodeId="34">
+          <TransformGroup name="levelArea1Width" translation="0 0 2" nodeId="35"/>
+          <TransformGroup name="levelArea1Height" translation="2 0 0" nodeId="36"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="indoorAreas" nodeId="37"/>
+      <TransformGroup name="testAreas" nodeId="38">
+        <TransformGroup name="testArea1Start" translation="0.978327 0 -2.45503" rotation="0 -90 0" nodeId="39">
+          <TransformGroup name="testArea1End" translation="4.5 3 6" nodeId="40"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="tipOcclusionUpdateAreas" nodeId="41">
+        <TransformGroup name="tipOcclusionUpdateArea1Start" translation="-1 0 -3" nodeId="42">
+          <TransformGroup name="tipOcclusionUpdateArea1End" translation="10 -9.09495e-15 7" nodeId="43"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="triggers" translation="-0.0989943 -1.44772 -4.40624" nodeId="222">
+        <Shape name="infoTrigger" translation="1.09899 1.44772 4.40624" scale="0.45 0.6 0.4" shapeId="5" visibility="false" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" nodeId="123" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="7"/>
+        <TransformGroup name="teleportNode" translation="2.20891 0 1.40074" nodeId="44"/>
+      </TransformGroup>
+      <TransformGroup name="collisions" nodeId="45"/>
+      <TransformGroup name="sellingStation" translation="-2.8 0 0" nodeId="46">
+        <TransformGroup name="warningStripeGroup-wood" nodeId="47">
+          <Shape name="warningStripe" translation="2 0 2" shapeId="6" nodeId="48" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
+          <Shape name="warningStripe" translation="-2 0 2" shapeId="7" nodeId="49" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
+          <Shape name="warningStripe" translation="2 0 -2" shapeId="8" nodeId="50" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
+          <Shape name="warningStripe" translation="-2 0 -2" shapeId="9" nodeId="51" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
+        </TransformGroup>
+        <TransformGroup name="triggers" scale="0.4 0.001 0.4" nodeId="52">
+          <Shape name="unloadBulkTrigger" translation="-0.0124528 -0.170555 0" shapeId="10" kinematic="true" trigger="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" nodeId="53" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="7"/>
+          <Shape name="unloadPalletTrigger" translation="-0.0124528 -0.170555 0" shapeId="11" kinematic="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x10000" nodeId="54" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="7"/>
+          <Shape name="unloadBaleTrigger" translation="0.0249054 0.341109 0" shapeId="12" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000" nodeId="55" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="7"/>
+        </TransformGroup>
+        <TransformGroup name="unloadTriggerMarker" translation="0.797157 0 0.3" nodeId="56"/>
+        <TransformGroup name="grateLinkNode" nodeId="231"/>
+      </TransformGroup>
+      <TransformGroup name="woodchipLoad" nodeId="57">
+        <Shape name="loadWoodchipTrigger" translation="-2.2 0 0.133" shapeId="13" visibility="false" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000000" objectMask="0x1000000" nodeId="58" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="7"/>
+        <TransformGroup name="loadWoodchipTriggerMarker" translation="-2 0 -0.3" nodeId="59"/>
+      </TransformGroup>
+    </TransformGroup>
+  </Scene>
+
+</i3D>

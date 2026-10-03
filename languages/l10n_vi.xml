@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <translationContributors/>
+    <texts>
+        <text name="shopItem_industrialSawmill" text="Xưởng cưa công nghiệp (Sản xuất)" />
+        <text name="shopItem_industrialSawmillSell" text="Xưởng cưa công nghiệp (Bán tại đây)" />
+        <text name="shopItem_industrialSawmillBuy" text="Xưởng cưa công nghiệp (Mua tại đây)" />
+        <text name="shopItem_industrialSawmillWarehouse" text="Xưởng cưa công nghiệp (Kho)" />
+        <text name="shopItem_industrialSawmillAuto" text="Xưởng cưa công nghiệp (Sản xuất, Tự động)" />
+        <text name="shopItem_industrialSawmillDelivery" text="Trung tâm phân phối gỗ công nghiệp" />
+        <text name="shopItem_industrialExtensionSmall" text="Phần mở rộng công nghiệp (Nhỏ)" />
+        <text name="shopItem_industrialExtensionLarge" text="Phần mở rộng công nghiệp (Lớn)" />
+        
+        <text name="function_woodProductSell" text="Bán trực tiếp gỗ, sản phẩm gỗ đóng pallet và dăm gỗ!" />
+        <text name="function_woodProductBuy" text="Không muốn làm lâm nghiệp? Mua sản phẩm gỗ đóng pallet tại đây!" />
+        <text name="function_woodStorageDelivery" text="Lưu trữ &amp; giao gỗ số lượng lớn." />
+        <text name="function_woodChipDelivery" text="Lưu trữ &amp; giao dăm gỗ số lượng lớn." />
+        <text name="function_sawmillExtension" text="Tăng sức chứa kho của xưởng cưa. Phải được đặt gần xưởng cưa." />
+        
+        <text name="warning_sawmillTooFar" text="Phần mở rộng xưởng cưa phải được đặt cạnh xưởng cưa." />
+        
+        <text name="configuration_visual" text="Giao diện xưởng cưa" />
+        <text name="configuration_rusted" text="Gỉ sét nhưng đáng tin cậy" />
+        <text name="configuration_sawhorse" text="Cưa dầm" />
+        <text name="configuration_logPile" text="Đống gỗ tròn" />
+        <text name="configuration_oldBoards" text="Ván cũ" />
+        <text name="configuration_newBoards" text="Ván mới" />
+        <text name="configuration_construction" text="Vật liệu xây dựng" />
+        <text name="configuration_none" text="Không trang trí" />
+
+        <text name="delivery" text="Giao hàng" />
+    </texts>
+</l10n>

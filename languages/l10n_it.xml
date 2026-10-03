@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <translationContributors/>
+    <texts>
+        <text name="shopItem_industrialSawmill" text="Segheria industriale (Produzione)" />
+        <text name="shopItem_industrialSawmillSell" text="Segheria industriale (Vendi qui)" />
+        <text name="shopItem_industrialSawmillBuy" text="Segheria industriale (Compra qui)" />
+        <text name="shopItem_industrialSawmillWarehouse" text="Segheria industriale (Magazzino)" />
+        <text name="shopItem_industrialSawmillAuto" text="Segheria industriale (Produzione, Auto)" />
+        <text name="shopItem_industrialSawmillDelivery" text="Distribuzione industriale del legname" />
+        <text name="shopItem_industrialExtensionSmall" text="Ampliamento industriale (Piccolo)" />
+        <text name="shopItem_industrialExtensionLarge" text="Ampliamento industriale (Grande)" />
+        
+        <text name="function_woodProductSell" text="Vendi direttamente legname, prodotti in legno pallettizzati e cippato!" />
+        <text name="function_woodProductBuy" text="Non ti va di occuparti di silvicoltura? Acquista qui prodotti in legno pallettizzati!" />
+        <text name="function_woodStorageDelivery" text="Stocca &amp; consegna legname sfuso." />
+        <text name="function_woodChipDelivery" text="Stocca &amp; consegna cippato sfuso." />
+        <text name="function_sawmillExtension" text="Aumenta la capacità di stoccaggio della tua segheria. Deve essere posizionato vicino a una segheria." />
+        
+        <text name="warning_sawmillTooFar" text="Un ampliamento della segheria deve essere posizionato accanto a una segheria." />
+        
+        <text name="configuration_visual" text="Aspetto della segheria" />
+        <text name="configuration_rusted" text="Arrugginita ma affidabile" />
+        <text name="configuration_sawhorse" text="Sega per travi" />
+        <text name="configuration_logPile" text="Catasta di tronchi" />
+        <text name="configuration_oldBoards" text="Assi vecchie" />
+        <text name="configuration_newBoards" text="Assi nuove" />
+        <text name="configuration_construction" text="Materiali da costruzione" />
+        <text name="configuration_none" text="Nessun elemento visivo" />
+
+        <text name="delivery" text="Consegna" />
+    </texts>
+</l10n>

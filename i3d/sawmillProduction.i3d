@@ -2,7 +2,7 @@
 
 <i3D name="sawmillProduction.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
   <Asset>
-    <Export program="GIANTS Editor 64bit" version="10.0.3"/>
+    <Export program="GIANTS Editor 64bit" version="10.0.10"/>
   </Asset>
 
   <Files>
@@ -210,6 +210,20 @@
               <Shape name="warningStripe" translation="-1.5 0 1.5" shapeId="15" nodeId="151" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
               <Shape name="warningStripe" translation="1.5 0 -1.5" shapeId="16" nodeId="152" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
               <Shape name="warningStripe" translation="-1.5 0 -1.5" shapeId="11" nodeId="153" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
+            </TransformGroup>
+          </TransformGroup>
+          <TransformGroup name="spawner-4-prefab" translation="1.2652e-07 0 4.17442" rotation="-0 90 0" nodeId="155">
+            <TransformGroup name="spawnSpace1start" translation="-1.5 0 1.1" nodeId="156">
+              <TransformGroup name="spawnSpace1end" translation="3 0 2.27374e-15" nodeId="157"/>
+            </TransformGroup>
+            <TransformGroup name="spawnSpace2start" translation="-1.5 1.8 1.1" nodeId="158">
+              <TransformGroup name="spawnSpace2end" translation="3 0 2.27374e-15" nodeId="159"/>
+            </TransformGroup>
+            <TransformGroup name="warningStripeGroup-3x3" nodeId="168">
+              <Shape name="warningStripe" translation="1.5 0 1.5" shapeId="8" nodeId="169" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
+              <Shape name="warningStripe" translation="-1.5 0 1.5" shapeId="15" nodeId="170" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
+              <Shape name="warningStripe" translation="1.5 0 -1.5" shapeId="16" nodeId="171" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
+              <Shape name="warningStripe" translation="-1.5 0 -1.5" shapeId="11" nodeId="172" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="8"/>
             </TransformGroup>
           </TransformGroup>
         </TransformGroup>

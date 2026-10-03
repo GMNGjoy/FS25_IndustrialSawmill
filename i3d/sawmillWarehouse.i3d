@@ -78,8 +78,8 @@
           <Shape name="warningStripe" translation="-5 0 -5" shapeId="6" nodeId="58" castsShadows="false" receiveShadows="true" nonRenderable="true" distanceBlending="false" terrainDecal="true" materialIds="7"/>
         </TransformGroup>
         <Shape name="unloadBulkTrigger" translation="0.5 0.0299268 0" shapeId="7" visibility="false" kinematic="true" trigger="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" nodeId="59" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="5"/>
-        <Shape name="unloadPalletTrigger" translation="0.5 -0.117445 0" shapeId="7" visibility="false" kinematic="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x10000" nodeId="60" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="5"/>
-        <Shape name="unloadBaleTrigger" translation="0.5 0.511664 0" shapeId="8" visibility="false" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000" nodeId="61" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="5"/>
+        <Shape name="unloadPalletTrigger" translation="0.5 1 0" shapeId="8" visibility="false" kinematic="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x10000" nodeId="60" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="5"/>
+        <Shape name="unloadBaleTrigger" translation="0.5 0.511664 0" shapeId="9" visibility="false" kinematic="true" compound="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000" nodeId="61" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="5"/>
       </TransformGroup>
       <TransformGroup name="buyingStation" nodeId="62">
         <TransformGroup name="buyPlayerTriggerMarker" translation="0 0.2 3.4" nodeId="63"/>

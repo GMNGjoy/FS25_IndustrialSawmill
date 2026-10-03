@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <translationContributors/>
+    <texts>
+        <text name="shopItem_industrialSawmill" text="Teollisuussaha (Tuotanto)" />
+        <text name="shopItem_industrialSawmillSell" text="Teollisuussaha (Myy täällä)" />
+        <text name="shopItem_industrialSawmillBuy" text="Teollisuussaha (Osta täältä)" />
+        <text name="shopItem_industrialSawmillWarehouse" text="Teollisuussaha (Varasto)" />
+        <text name="shopItem_industrialSawmillAuto" text="Teollisuussaha (Tuotanto, Auto)" />
+        <text name="shopItem_industrialSawmillDelivery" text="Teollinen puunjakelu" />
+        <text name="shopItem_industrialExtensionSmall" text="Teollisuuslaajennus (Pieni)" />
+        <text name="shopItem_industrialExtensionLarge" text="Teollisuuslaajennus (Suuri)" />
+        
+        <text name="function_woodProductSell" text="Myy suoraan puuta, lavoille pakattuja puutuotteita ja haketta!" />
+        <text name="function_woodProductBuy" text="Etkö halua harjoittaa metsätaloutta? Osta lavoille pakattuja puutuotteita täältä!" />
+        <text name="function_woodStorageDelivery" text="Varastoi &amp; toimita puuta irtotavarana." />
+        <text name="function_woodChipDelivery" text="Varastoi &amp; toimita haketta irtotavarana." />
+        <text name="function_sawmillExtension" text="Kasvattaa sahasi varastokapasiteettia. On sijoitettava sahan lähelle." />
+        
+        <text name="warning_sawmillTooFar" text="Sahan laajennus on sijoitettava sahan viereen." />
+        
+        <text name="configuration_visual" text="Sahan ulkoasu" />
+        <text name="configuration_rusted" text="Ruosteinen mutta luotettava" />
+        <text name="configuration_sawhorse" text="Palkkisaha" />
+        <text name="configuration_logPile" text="Tukkipino" />
+        <text name="configuration_oldBoards" text="Vanhat laudat" />
+        <text name="configuration_newBoards" text="Uudet laudat" />
+        <text name="configuration_construction" text="Rakennusmateriaalit" />
+        <text name="configuration_none" text="Ei koristelua" />
+
+        <text name="delivery" text="Toimitus" />
+    </texts>
+</l10n>

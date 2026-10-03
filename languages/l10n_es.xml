@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <translationContributors/>
+    <texts>
+        <text name="shopItem_industrialSawmill" text="Aserradero industrial (Producción)" />
+        <text name="shopItem_industrialSawmillSell" text="Aserradero industrial (Vender aquí)" />
+        <text name="shopItem_industrialSawmillBuy" text="Aserradero industrial (Comprar aquí)" />
+        <text name="shopItem_industrialSawmillWarehouse" text="Aserradero industrial (Almacén)" />
+        <text name="shopItem_industrialSawmillAuto" text="Aserradero industrial (Producción, Auto)" />
+        <text name="shopItem_industrialSawmillDelivery" text="Distribución industrial de madera" />
+        <text name="shopItem_industrialExtensionSmall" text="Ampliación industrial (Pequeña)" />
+        <text name="shopItem_industrialExtensionLarge" text="Ampliación industrial (Grande)" />
+        
+        <text name="function_woodProductSell" text="¡Vende directamente madera, productos de madera en palés y astillas de madera!" />
+        <text name="function_woodProductBuy" text="¿No te apetece la silvicultura? ¡Compra aquí productos de madera en palés!" />
+        <text name="function_woodStorageDelivery" text="Almacena &amp; entrega madera a granel." />
+        <text name="function_woodChipDelivery" text="Almacena &amp; entrega astillas de madera a granel." />
+        <text name="function_sawmillExtension" text="Aumenta la capacidad de almacenamiento de tu aserradero. Debe colocarse cerca de un aserradero." />
+        
+        <text name="warning_sawmillTooFar" text="Una ampliación del aserradero debe colocarse junto a un aserradero." />
+        
+        <text name="configuration_visual" text="Aspecto del aserradero" />
+        <text name="configuration_rusted" text="Oxidado pero fiable" />
+        <text name="configuration_sawhorse" text="Sierra de vigas" />
+        <text name="configuration_logPile" text="Pila de troncos" />
+        <text name="configuration_oldBoards" text="Tablas viejas" />
+        <text name="configuration_newBoards" text="Tablas nuevas" />
+        <text name="configuration_construction" text="Materiales de construcción" />
+        <text name="configuration_none" text="Sin decoración" />
+
+        <text name="delivery" text="Entrega" />
+    </texts>
+</l10n>

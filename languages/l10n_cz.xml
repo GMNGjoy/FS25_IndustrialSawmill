@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <translationContributors/>
+    <texts>
+        <text name="shopItem_industrialSawmill" text="Průmyslová pila (Výroba)" />
+        <text name="shopItem_industrialSawmillSell" text="Průmyslová pila (Prodej zde)" />
+        <text name="shopItem_industrialSawmillBuy" text="Průmyslová pila (Nákup zde)" />
+        <text name="shopItem_industrialSawmillWarehouse" text="Průmyslová pila (Sklad)" />
+        <text name="shopItem_industrialSawmillAuto" text="Průmyslová pila (Výroba, Auto)" />
+        <text name="shopItem_industrialSawmillDelivery" text="Průmyslová distribuce dřeva" />
+        <text name="shopItem_industrialExtensionSmall" text="Průmyslové rozšíření (Malé)" />
+        <text name="shopItem_industrialExtensionLarge" text="Průmyslové rozšíření (Velké)" />
+        
+        <text name="function_woodProductSell" text="Prodávejte přímo dřevo, dřevěné výrobky na paletách a dřevní štěpku!" />
+        <text name="function_woodProductBuy" text="Nechce se vám do lesnictví? Kupte si zde dřevěné výrobky na paletách!" />
+        <text name="function_woodStorageDelivery" text="Skladujte &amp; dodávejte dřevo ve velkém." />
+        <text name="function_woodChipDelivery" text="Skladujte &amp; dodávejte dřevní štěpku ve velkém." />
+        <text name="function_sawmillExtension" text="Zvyšuje skladovací kapacitu vaší pily. Musí být umístěno poblíž pily." />
+        
+        <text name="warning_sawmillTooFar" text="Rozšíření pily musí být umístěno vedle pily." />
+        
+        <text name="configuration_visual" text="Vzhled pily" />
+        <text name="configuration_rusted" text="Rezavá, ale spolehlivá" />
+        <text name="configuration_sawhorse" text="Pila na trámy" />
+        <text name="configuration_logPile" text="Hromada klád" />
+        <text name="configuration_oldBoards" text="Stará prkna" />
+        <text name="configuration_newBoards" text="Nová prkna" />
+        <text name="configuration_construction" text="Stavební materiály" />
+        <text name="configuration_none" text="Bez dekorace" />
+
+        <text name="delivery" text="Dodávka" />
+    </texts>
+</l10n>

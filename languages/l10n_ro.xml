@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <translationContributors/>
+    <texts>
+        <text name="shopItem_industrialSawmill" text="Gater industrial (Producție)" />
+        <text name="shopItem_industrialSawmillSell" text="Gater industrial (Vinde aici)" />
+        <text name="shopItem_industrialSawmillBuy" text="Gater industrial (Cumpără aici)" />
+        <text name="shopItem_industrialSawmillWarehouse" text="Gater industrial (Depozit)" />
+        <text name="shopItem_industrialSawmillAuto" text="Gater industrial (Producție, Auto)" />
+        <text name="shopItem_industrialSawmillDelivery" text="Distribuție industrială de lemn" />
+        <text name="shopItem_industrialExtensionSmall" text="Extensie industrială (Mică)" />
+        <text name="shopItem_industrialExtensionLarge" text="Extensie industrială (Mare)" />
+        
+        <text name="function_woodProductSell" text="Vinde direct lemn, produse din lemn paletizate și așchii de lemn!" />
+        <text name="function_woodProductBuy" text="Nu ai chef de silvicultură? Cumpără aici produse din lemn paletizate!" />
+        <text name="function_woodStorageDelivery" text="Depozitează &amp; livrează lemn în vrac." />
+        <text name="function_woodChipDelivery" text="Depozitează &amp; livrează așchii de lemn în vrac." />
+        <text name="function_sawmillExtension" text="Mărește capacitatea de depozitare a gaterului tău. Trebuie amplasată lângă un gater." />
+        
+        <text name="warning_sawmillTooFar" text="O extensie de gater trebuie amplasată lângă un gater." />
+        
+        <text name="configuration_visual" text="Aspectul gaterului" />
+        <text name="configuration_rusted" text="Ruginit, dar de încredere" />
+        <text name="configuration_sawhorse" text="Ferăstrău pentru grinzi" />
+        <text name="configuration_logPile" text="Grămadă de bușteni" />
+        <text name="configuration_oldBoards" text="Scânduri vechi" />
+        <text name="configuration_newBoards" text="Scânduri noi" />
+        <text name="configuration_construction" text="Materiale de construcții" />
+        <text name="configuration_none" text="Fără decor" />
+
+        <text name="delivery" text="Livrare" />
+    </texts>
+</l10n>
