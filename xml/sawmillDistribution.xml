@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <placeable type="productionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://validation.gdn.giants-software.com/xml/fs25/placeable.xsd">
     <storeData>
-        <name>$l10n_shopItem_industrialSawmillDelivery</name>
+        <name>$l10n_shopItem_industrialSawmillDistribution</name>
         <functions>
             <function>$l10n_function_productionPoint</function>
-            <function>$l10n_function_woodStorageDelivery</function>
+            <function>$l10n_function_woodStorageDistribution</function>
         </functions>
-        <image>icons/store_industrialSawmillDelivery.png</image>
+        <image>icons/store_industrialSawmillDistribution.png</image>
         <price>5000</price>
         <lifetime>100</lifetime>
-        <dailyUpkeep>0.3</dailyUpkeep>
+        <dailyUpkeep>0.2</dailyUpkeep>
         <canBeSold>true</canBeSold>
         <showInStore>true</showInStore>
         <rotation>110</rotation>
@@ -71,7 +71,7 @@
 
     <productionPoint>
         <productions sharedThroughputCapacity="false">
-            <production id="delivery" name="%s %s" params="$l10n_fillType_wood|$l10n_delivery" cyclesPerHour="100" costsPerActiveHour="0.5">
+            <production id="delivery" name="%s %s" params="$l10n_fillType_wood|$l10n_distribution" cyclesPerHour="100" costsPerActiveHour="0.5">
                 <inputs>
                     <input fillType="WOOD" amount="100" />
                 </inputs>

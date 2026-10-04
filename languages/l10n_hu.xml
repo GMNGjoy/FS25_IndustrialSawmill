@@ -7,14 +7,13 @@
         <text name="shopItem_industrialSawmillBuy" text="Ipari fűrésztelep (Vásárlás itt)" />
         <text name="shopItem_industrialSawmillWarehouse" text="Ipari fűrésztelep (Raktár)" />
         <text name="shopItem_industrialSawmillAuto" text="Ipari fűrésztelep (Termelés, Auto)" />
-        <text name="shopItem_industrialSawmillDelivery" text="Ipari faanyag-elosztó" />
-        <text name="shopItem_industrialExtensionSmall" text="Ipari bővítmény (Kicsi)" />
-        <text name="shopItem_industrialExtensionLarge" text="Ipari bővítmény (Nagy)" />
+        <text name="shopItem_industrialSawmillDistribution" text="Ipari faanyag-elosztó" />
+        <text name="shopItem_industrialWoodchipDistribution" text="Ipari faapríték-elosztó" />
         
         <text name="function_woodProductSell" text="Adj el közvetlenül fát, raklapos fatermékeket és faaprítékot!" />
         <text name="function_woodProductBuy" text="Nincs kedved az erdészethez? Vásárolj itt raklapos fatermékeket!" />
-        <text name="function_woodStorageDelivery" text="Fa tárolása &amp; szállítása ömlesztve." />
-        <text name="function_woodChipDelivery" text="Faapríték tárolása &amp; szállítása ömlesztve." />
+        <text name="function_woodStorageDistribution" text="Fa tárolása &amp; szállítása ömlesztve." />
+        <text name="function_woodChipDistribution" text="Faapríték tárolása &amp; szállítása ömlesztve." />
         <text name="function_sawmillExtension" text="Növeli a fűrésztelep tárolókapacitását. Fűrésztelep közelébe kell helyezni." />
         
         <text name="warning_sawmillTooFar" text="A fűrésztelep-bővítményt fűrésztelep mellé kell helyezni." />

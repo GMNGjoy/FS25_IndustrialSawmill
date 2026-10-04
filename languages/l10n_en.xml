@@ -7,14 +7,13 @@
         <text name="shopItem_industrialSawmillBuy" text="Industrial Sawmill (Buy Here)" />
         <text name="shopItem_industrialSawmillWarehouse" text="Industrial Sawmill (Warehouse)" />
         <text name="shopItem_industrialSawmillAuto" text="Industrial Sawmill (Production, Auto)" />
-        <text name="shopItem_industrialSawmillDelivery" text="Industrial Wood Distribution" />
-        <text name="shopItem_industrialExtensionSmall" text="Industrial Extension (Small)" />
-        <text name="shopItem_industrialExtensionLarge" text="Industrial Extension (Large)" />
+        <text name="shopItem_industrialSawmillDistribution" text="Industrial Wood Distribution" />
+        <text name="shopItem_industrialWoodchipDistribution" text="Industrial Woodchip Distribution" />
         
         <text name="function_woodProductSell" text="Direct sell wood, palletized wood products and wood chips!" />
         <text name="function_woodProductBuy" text="Don't want to do forestry? Buy palletized wood products here!" />
-        <text name="function_woodStorageDelivery" text="Store &amp; deliver wood in bulk." />
-        <text name="function_woodChipDelivery" text="Store &amp; deliver woodchips in bulk." />
+        <text name="function_woodStorageDistribution" text="Store &amp; distribute wood in bulk." />
+        <text name="function_woodChipDistribution" text="Store &amp; distribute woodchips in bulk." />
         <text name="function_sawmillExtension" text="Increases the storage capacity of your sawmill. Must be placed near a sawmill." />
         
         <text name="warning_sawmillTooFar" text="A sawmill extension needs to be placed next to a sawmill." />
@@ -28,6 +27,6 @@
         <text name="configuration_construction" text="Construction Materials" />
         <text name="configuration_none" text="No Visual" />
 
-        <text name="delivery" text="Delivery" />
+        <text name="distribution" text="Distribution" />
     </texts>
 </l10n>

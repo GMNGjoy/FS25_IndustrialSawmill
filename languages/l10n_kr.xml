@@ -7,14 +7,13 @@
         <text name="shopItem_industrialSawmillBuy" text="산업용 제재소 (구매)" />
         <text name="shopItem_industrialSawmillWarehouse" text="산업용 제재소 (창고)" />
         <text name="shopItem_industrialSawmillAuto" text="산업용 제재소 (생산, 자동)" />
-        <text name="shopItem_industrialSawmillDelivery" text="산업용 목재 유통센터" />
-        <text name="shopItem_industrialExtensionSmall" text="산업용 확장 시설 (소형)" />
-        <text name="shopItem_industrialExtensionLarge" text="산업용 확장 시설 (대형)" />
+        <text name="shopItem_industrialSawmillDistribution" text="산업용 목재 유통센터" />
+        <text name="shopItem_industrialWoodchipDistribution" text="산업용 우드칩 유통센터" />
         
         <text name="function_woodProductSell" text="목재, 팔레트 목재 제품, 우드칩을 직접 판매하세요!" />
         <text name="function_woodProductBuy" text="임업은 하기 싫으신가요? 여기서 팔레트 목재 제품을 구매하세요!" />
-        <text name="function_woodStorageDelivery" text="목재를 대량으로 보관 &amp; 배송합니다." />
-        <text name="function_woodChipDelivery" text="우드칩을 대량으로 보관 &amp; 배송합니다." />
+        <text name="function_woodStorageDistribution" text="목재를 대량으로 보관 &amp; 배송합니다." />
+        <text name="function_woodChipDistribution" text="우드칩을 대량으로 보관 &amp; 배송합니다." />
         <text name="function_sawmillExtension" text="제재소의 저장 용량을 늘립니다. 제재소 근처에 배치해야 합니다." />
         
         <text name="warning_sawmillTooFar" text="제재소 확장 시설은 제재소 옆에 배치해야 합니다." />

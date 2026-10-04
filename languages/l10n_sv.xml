@@ -7,14 +7,13 @@
         <text name="shopItem_industrialSawmillBuy" text="Industriellt sågverk (Köp här)" />
         <text name="shopItem_industrialSawmillWarehouse" text="Industriellt sågverk (Lager)" />
         <text name="shopItem_industrialSawmillAuto" text="Industriellt sågverk (Produktion, Auto)" />
-        <text name="shopItem_industrialSawmillDelivery" text="Industriell virkesdistribution" />
-        <text name="shopItem_industrialExtensionSmall" text="Industriell utbyggnad (Liten)" />
-        <text name="shopItem_industrialExtensionLarge" text="Industriell utbyggnad (Stor)" />
+        <text name="shopItem_industrialSawmillDistribution" text="Industriell virkesdistribution" />
+        <text name="shopItem_industrialWoodchipDistribution" text="Industriell flisdistribution" />
         
         <text name="function_woodProductSell" text="Sälj virke, träprodukter på pall och flis direkt!" />
         <text name="function_woodProductBuy" text="Inget sug efter skogsbruk? Köp träprodukter på pall här!" />
-        <text name="function_woodStorageDelivery" text="Lagra &amp; leverera virke i bulk." />
-        <text name="function_woodChipDelivery" text="Lagra &amp; leverera flis i bulk." />
+        <text name="function_woodStorageDistribution" text="Lagra &amp; leverera virke i bulk." />
+        <text name="function_woodChipDistribution" text="Lagra &amp; leverera flis i bulk." />
         <text name="function_sawmillExtension" text="Ökar lagringskapaciteten för ditt sågverk. Måste placeras nära ett sågverk." />
         
         <text name="warning_sawmillTooFar" text="En sågverksutbyggnad måste placeras bredvid ett sågverk." />

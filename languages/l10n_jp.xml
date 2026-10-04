@@ -7,14 +7,13 @@
         <text name="shopItem_industrialSawmillBuy" text="工業用製材所 (購入)" />
         <text name="shopItem_industrialSawmillWarehouse" text="工業用製材所 (倉庫)" />
         <text name="shopItem_industrialSawmillAuto" text="工業用製材所 (生産・自動)" />
-        <text name="shopItem_industrialSawmillDelivery" text="工業用木材配送センター" />
-        <text name="shopItem_industrialExtensionSmall" text="工業用拡張施設 (小)" />
-        <text name="shopItem_industrialExtensionLarge" text="工業用拡張施設 (大)" />
+        <text name="shopItem_industrialSawmillDistribution" text="工業用木材配送センター" />
+        <text name="shopItem_industrialWoodchipDistribution" text="工業用ウッドチップ配送センター" />
         
         <text name="function_woodProductSell" text="木材、パレット積み木材製品、ウッドチップを直接販売！" />
         <text name="function_woodProductBuy" text="林業はしたくない？ここでパレット積み木材製品を購入しよう！" />
-        <text name="function_woodStorageDelivery" text="木材を大量に保管・配送します。" />
-        <text name="function_woodChipDelivery" text="ウッドチップを大量に保管・配送します。" />
+        <text name="function_woodStorageDistribution" text="木材を大量に保管・配送します。" />
+        <text name="function_woodChipDistribution" text="ウッドチップを大量に保管・配送します。" />
         <text name="function_sawmillExtension" text="製材所の保管容量を増やします。製材所の近くに設置する必要があります。" />
         
         <text name="warning_sawmillTooFar" text="製材所拡張施設は製材所の隣に設置する必要があります。" />

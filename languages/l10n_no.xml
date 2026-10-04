@@ -7,14 +7,13 @@
         <text name="shopItem_industrialSawmillBuy" text="Industrielt sagbruk (Kjøp her)" />
         <text name="shopItem_industrialSawmillWarehouse" text="Industrielt sagbruk (Lager)" />
         <text name="shopItem_industrialSawmillAuto" text="Industrielt sagbruk (Produksjon, Auto)" />
-        <text name="shopItem_industrialSawmillDelivery" text="Industriell tømmerdistribusjon" />
-        <text name="shopItem_industrialExtensionSmall" text="Industriell utvidelse (Liten)" />
-        <text name="shopItem_industrialExtensionLarge" text="Industriell utvidelse (Stor)" />
+        <text name="shopItem_industrialSawmillDistribution" text="Industriell tømmerdistribusjon" />
+        <text name="shopItem_industrialWoodchipDistribution" text="Industriell flisdistribusjon" />
         
         <text name="function_woodProductSell" text="Selg tømmer, treprodukter på paller og flis direkte!" />
         <text name="function_woodProductBuy" text="Ikke lyst til å drive skogbruk? Kjøp treprodukter på paller her!" />
-        <text name="function_woodStorageDelivery" text="Lagre &amp; lever tømmer i bulk." />
-        <text name="function_woodChipDelivery" text="Lagre &amp; lever flis i bulk." />
+        <text name="function_woodStorageDistribution" text="Lagre &amp; lever tømmer i bulk." />
+        <text name="function_woodChipDistribution" text="Lagre &amp; lever flis i bulk." />
         <text name="function_sawmillExtension" text="Øker lagringskapasiteten til sagbruket ditt. Må plasseres nær et sagbruk." />
         
         <text name="warning_sawmillTooFar" text="En sagbruksutvidelse må plasseres ved siden av et sagbruk." />

@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<modDesc descVersion="95">
+<modDesc descVersion="114">
     <author>GMNGjoy</author>
-    <version>1.0.1.0</version>
+    <version>1.0.1.7</version>
     <title>
         <en>Industrial Sawmill</en>
         <de>Industrielles Sägewerk</de>
+        <fr>Scierie industrielle</fr>
     </title>
     <description>
         <en><![CDATA[
@@ -29,14 +30,14 @@ Category: Sellpoints
 Price: $2,000
 Monthly upkeep: $3
 Products Accepted: Wood, Planks, Planks Long, Wood Beams, Prefab Walls, Wood Chips
-Configurations:  Visual (Default | Rusty but trusty)
+Configurations: Visual (Default | Rusty but trusty)
 
 INDUSTRIAL SAWMILL (Buy)
 Category: Containers
 Price: $4,000
 Monthly upkeep: $3
 Products Sold: Planks, Planks Long, Wood Beams, Prefab Walls, Wood Chips
-Configurations:  Visual (Default | Rusty but trusty)
+Configurations: Visual (Default | Rusty but trusty)
 
 INDUSTRIAL SAWMILL (Warehouse)
 Category: Sellpoints
@@ -46,6 +47,21 @@ Products Accepted: Wood, Planks, Planks Long, Wood Beams, Prefab Walls, Wood Chi
 Products Sold: Planks, Planks Long, Wood Beams, Prefab Walls, Wood Chips
 Configurations: Visual (Default | Rusty but trusty)
 
+INDUSTRIAL WOOD DISTRIBUTION
+Category: Productions
+Price: $5,000
+Monthly upkeep: $2
+Production Recipes:
+- Wood Distribution (240 cycles / Month, $12 / Month) : 100 Wood = 100 Wood
+Configurations: Visual (Multiple options)
+
+INDUSTRIAL WOODCHIP DISTRIBUTION
+Category: Productions
+Price: $4,000
+Monthly upkeep: $2
+Production Recipes:
+- Wood Chip Distribution (240 cycles / Month, $12 / Month) : 100 Wood Chips = 100 Wood Chips
+
 Placement Note:
 If you wish to place a shed over the sawmill - place the shed first, then using free-placement mode, place the sawmill under the shed.
 
@@ -53,10 +69,10 @@ For license & feedback, please visit
 GitHub link: https://github.com/GMNGjoy/FS25_IndustrialSawmill
 
 CHANGELOG 1.1.0.0
-- Added a "Delivery" Sawmill placeable to facilitate delivering wood from the field to any production.
-- Added a "Woodchip Delivery" placeable to facilitate delivering woodchips from the field to any production.
+- Added a "Wood Distribution" placeable to facilitate delivering wood from the field to any production.
+- Added a "Wood Chip Distribution" placeable to facilitate delivering woodchips from the field to any production.
 - Added visual variations that can be chosen when placing all sawmill variations - allowing more customization of the sawmill visual.
-- Added in full translation support.
+- Added full translation support.
 ]]></en>
         <de><![CDATA[
 Bist du es leid, über die gesamte Karte zu fahren, um dein Holz zu verkaufen, oder willst du ein kleines und effizientes Sägewerk direkt auf deinem Hof? Dann ist diese Mod genau das Richtige für dich.
@@ -65,12 +81,12 @@ Ein Sägewerk in der Größe eines Gehöfts für deine Farm mit zwei Versionen, 
 
 INDUSTRIELLES SÄGEWERK (Produktion)
 Kategorie: Fabriken
-Preis: 10,000 €
+Preis: 10.000 €
 Monatliche Unterhaltskosten: 9 €
 Produktionsrezepte:
 - Holz (Bretter) (240 Zyklen / Monat, 24€ / Monat) : 100 Holz = 90 Bretter + 10 Hackschnitzel
-- Holz (Holzbalken) (240 Zyklen / Monat, 48€ / Monat) : 100 Holz = 93 Lange Bretter + 7 Hackschnitzel
-- Holz (Lange Bretter) (240 Zyklen / Monat, 48€ / Monat) : 100 Holz = 94 Holzbalken + 6 Hackschnitzel
+- Holz (Lange Bretter) (240 Zyklen / Monat, 48€ / Monat) : 100 Holz = 93 Lange Bretter + 7 Hackschnitzel
+- Holz (Holzbalken) (240 Zyklen / Monat, 48€ / Monat) : 100 Holz = 94 Holzbalken + 6 Hackschnitzel
 - Holz Lieferung (240 Zyklen / Monat, 12€ / Monat) : 100 Holz = 100 Holz
 Konfigurationen: Erscheinungsbild (Standard | Rostig, aber zuverlässig)
 Alternative: "Auto" Version mit automatischem Abladen von Holz, für 50 € mehr.
@@ -93,31 +109,114 @@ INDUSTRIELLES SÄGEWERK (Händler)
 Kategorie: Verkaufsstellen
 Preis: 6.000 €
 Monatliche Unterhaltskosten: 6 €
-Verkaufbare Produkte: Holz, Bretter, Lange Bretter, Holzbalken, Fertigwand, Hackschnitzel
+Verkaufbare Produkte: Holz, Bretter, Lange Bretter, Holzbalken, Fertigwände, Hackschnitzel
 Angebotene Produkte: Bretter, Lange Bretter, Holzbalken, Fertigwände, Hackschnitzel
 Konfigurationen: Erscheinungsbild (Standard | Rostig, aber zuverlässig)
 
-Hinweis zur Platzierung: Wenn du eine Halle über dem Sägewerk platzieren möchtest, platziere zuerst die Halle und dann das Sägewerk mit aktiviertem Freien Modus unter dem Hallendach.
+INDUSTRIELLE HOLZVERTEILUNG
+Kategorie: Fabriken
+Preis: 5.000 €
+Monatliche Unterhaltskosten: 2 €
+Produktionsrezepte:
+- Holzverteilung (240 Zyklen / Monat, 12€ / Monat) : 100 Holz = 100 Holz
+Konfigurationen: Erscheinungsbild (Mehrere Optionen)
+
+INDUSTRIELLE HACKSCHNITZELVERTEILUNG
+Kategorie: Fabriken
+Preis: 4.000 €
+Monatliche Unterhaltskosten: 2 €
+Produktionsrezepte:
+- Hackschnitzelverteilung (240 Zyklen / Monat, 12€ / Monat) : 100 Hackschnitzel = 100 Hackschnitzel
+
+Hinweis zur Platzierung:
+Wenn du eine Halle über dem Sägewerk platzieren möchtest, platziere zuerst die Halle und dann das Sägewerk mit aktiviertem Freien Modus unter dem Hallendach.
 
 Besucht für Lizenz & Feedback bitte
 GitHub-Link: https://github.com/GMNGjoy/FS25_IndustrialSawmill
 
 CHANGELOG 1.1.0.0
-- Platzierbare „Liefer"-Sägewerksversion hinzugefügt, um Holz vom Feld an jedes Sägewerk liefern zu können
-- Platzierbare „Silo"- und „Erweiterungs"-Objekte hinzugefügt, mit denen sich die Lagerkapazität jeder Sägewerksversion erweitern lässt
-- Visuelle Varianten hinzugefügt, die beim Platzieren aller Sägewerksversionen ausgewählt werden können - für mehr optische Anpassungsmöglichkeiten des Sägewerks
+- Platzierbare „Holzverteilung" hinzugefügt, um Holz vom Feld an jede beliebige Produktion liefern zu können.
+- Platzierbare „Hackschnitzelverteilung" hinzugefügt, um Hackschnitzel vom Feld an jede beliebige Produktion liefern zu können.
+- Visuelle Varianten hinzugefügt, die beim Platzieren aller Sägewerksversionen ausgewählt werden können - für mehr optische Anpassungsmöglichkeiten des Sägewerks.
+- Vollständige Übersetzungsunterstützung hinzugefügt.
 ]]></de>
+        <fr><![CDATA[
+Fatigué de traverser toute la carte pour vendre votre bois, ou envie d'une petite scierie efficace directement sur votre ferme ? Ce mod est fait pour vous.
+
+Une scierie à taille de ferme, disponible en deux versions : point de vente direct ou scierie de production. Selon le style de votre ferme, la scierie est également disponible dans un look « rouillée mais fiable ».
+
+SCIERIE INDUSTRIELLE (Production)
+Catégorie : Productions
+Prix : 10 000 €
+Entretien mensuel : 9 €
+Recettes de production :
+- Bois (Planches) (240 cycles / mois, 24 € / mois) : 100 Bois = 90 Planches + 10 Copeaux de bois
+- Bois (Planches longues) (240 cycles / mois, 48 € / mois) : 100 Bois = 93 Planches longues + 7 Copeaux de bois
+- Bois (Poutres en bois) (240 cycles / mois, 48 € / mois) : 100 Bois = 94 Poutres en bois + 6 Copeaux de bois
+- Livraison de bois (240 cycles / mois, 12 € / mois) : 100 Bois = 100 Bois
+Configurations : Apparence (Par défaut | Rouillée mais fiable)
+Alternative : version « Auto » avec déchargement automatique du bois, pour 50 € de plus.
+
+SCIERIE INDUSTRIELLE (Vendre ici)
+Catégorie : Points de vente
+Prix : 2 000 €
+Entretien mensuel : 3 €
+Produits acceptés : Bois, Planches, Planches longues, Poutres en bois, Murs préfabriqués, Copeaux de bois
+Configurations : Apparence (Par défaut | Rouillée mais fiable)
+
+SCIERIE INDUSTRIELLE (Acheter ici)
+Catégorie : Conteneurs
+Prix : 4 000 €
+Entretien mensuel : 3 €
+Produits vendus : Planches, Planches longues, Poutres en bois, Murs préfabriqués, Copeaux de bois
+Configurations : Apparence (Par défaut | Rouillée mais fiable)
+
+SCIERIE INDUSTRIELLE (Entrepôt)
+Catégorie : Points de vente
+Prix : 6 000 €
+Entretien mensuel : 6 €
+Produits acceptés : Bois, Planches, Planches longues, Poutres en bois, Murs préfabriqués, Copeaux de bois
+Produits vendus : Planches, Planches longues, Poutres en bois, Murs préfabriqués, Copeaux de bois
+Configurations : Apparence (Par défaut | Rouillée mais fiable)
+
+DISTRIBUTION INDUSTRIELLE DE BOIS
+Catégorie : Productions
+Prix : 5 000 €
+Entretien mensuel : 2 €
+Recettes de production :
+- Distribution de bois (240 cycles / mois, 12 € / mois) : 100 Bois = 100 Bois
+Configurations : Apparence (Plusieurs options)
+
+DISTRIBUTION INDUSTRIELLE DE COPEAUX DE BOIS
+Catégorie : Productions
+Prix : 4 000 €
+Entretien mensuel : 2 €
+Recettes de production :
+- Distribution de copeaux de bois (240 cycles / mois, 12 € / mois) : 100 Copeaux de bois = 100 Copeaux de bois
+
+Remarque sur le placement :
+Si vous souhaitez placer un hangar au-dessus de la scierie, placez d'abord le hangar, puis placez la scierie sous le hangar en mode de placement libre.
+
+Pour la licence et vos retours, rendez-vous sur
+Lien GitHub : https://github.com/GMNGjoy/FS25_IndustrialSawmill
+
+CHANGELOG 1.1.0.0
+- Ajout d'un objet plaçable « Distribution de bois » pour faciliter la livraison du bois depuis le champ vers n'importe quelle production.
+- Ajout d'un objet plaçable « Distribution de copeaux de bois » pour faciliter la livraison des copeaux de bois depuis le champ vers n'importe quelle production.
+- Ajout de variantes visuelles sélectionnables lors du placement de toutes les versions de la scierie, pour davantage de personnalisation.
+- Ajout d'une prise en charge complète des traductions.
+]]></fr>
     </description>
     <iconFilename>icon_industrialSawmill.dds</iconFilename>
     <multiplayer supported="true"/>
     <storeItems>
         <storeItem xmlFilename="xml/sawmillProduction.xml"/>
+        <storeItem xmlFilename="xml/sawmillProductionAuto.xml"/>
         <storeItem xmlFilename="xml/sawmillSellpoint.xml"/>
         <storeItem xmlFilename="xml/sawmillBuypoint.xml"/>
         <storeItem xmlFilename="xml/sawmillWarehouse.xml"/>
-        <storeItem xmlFilename="xml/sawmillProductionAuto.xml"/>
-        <storeItem xmlFilename="xml/sawmillDelivery.xml"/>
-        <storeItem xmlFilename="xml/woodchipDelivery.xml"/>
+        <storeItem xmlFilename="xml/sawmillDistribution.xml"/>
+        <storeItem xmlFilename="xml/woodchipDistribution.xml"/>
     </storeItems>
     <l10n filenamePrefix="languages/l10n"/>
 </modDesc>

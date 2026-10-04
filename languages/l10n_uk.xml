@@ -7,14 +7,13 @@
         <text name="shopItem_industrialSawmillBuy" text="Промислова лісопилка (Купівля)" />
         <text name="shopItem_industrialSawmillWarehouse" text="Промислова лісопилка (Склад)" />
         <text name="shopItem_industrialSawmillAuto" text="Промислова лісопилка (Виробництво, Авто)" />
-        <text name="shopItem_industrialSawmillDelivery" text="Промисловий розподіл деревини" />
-        <text name="shopItem_industrialExtensionSmall" text="Промислове розширення (Мале)" />
-        <text name="shopItem_industrialExtensionLarge" text="Промислове розширення (Велике)" />
+        <text name="shopItem_industrialSawmillDistribution" text="Промисловий розподіл деревини" />
+        <text name="shopItem_industrialWoodchipDistribution" text="Промисловий розподіл тріски" />
         
         <text name="function_woodProductSell" text="Продавайте напряму деревину, вироби з дерева на піддонах і тріску!" />
         <text name="function_woodProductBuy" text="Не хочете займатися лісозаготівлею? Купуйте тут вироби з дерева на піддонах!" />
-        <text name="function_woodStorageDelivery" text="Зберігання &amp; доставка деревини навалом." />
-        <text name="function_woodChipDelivery" text="Зберігання &amp; доставка тріски навалом." />
+        <text name="function_woodStorageDistribution" text="Зберігання &amp; доставка деревини навалом." />
+        <text name="function_woodChipDistribution" text="Зберігання &amp; доставка тріски навалом." />
         <text name="function_sawmillExtension" text="Збільшує місткість складу вашої лісопилки. Потрібно розміщувати поруч із лісопилкою." />
         
         <text name="warning_sawmillTooFar" text="Розширення лісопилки потрібно розмістити поруч із лісопилкою." />

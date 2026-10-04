@@ -7,14 +7,13 @@
         <text name="shopItem_industrialSawmillBuy" text="Industriële zagerij (Hier kopen)" />
         <text name="shopItem_industrialSawmillWarehouse" text="Industriële zagerij (Magazijn)" />
         <text name="shopItem_industrialSawmillAuto" text="Industriële zagerij (Productie, Auto)" />
-        <text name="shopItem_industrialSawmillDelivery" text="Industriële houtdistributie" />
-        <text name="shopItem_industrialExtensionSmall" text="Industriële uitbreiding (Klein)" />
-        <text name="shopItem_industrialExtensionLarge" text="Industriële uitbreiding (Groot)" />
+        <text name="shopItem_industrialSawmillDistribution" text="Industriële houtdistributie" />
+        <text name="shopItem_industrialWoodchipDistribution" text="Industriële houtsnipperdistributie" />
         
         <text name="function_woodProductSell" text="Verkoop hier direct hout, houtproducten op pallets en houtsnippers!" />
         <text name="function_woodProductBuy" text="Geen zin in bosbouw? Koop hier houtproducten op pallets!" />
-        <text name="function_woodStorageDelivery" text="Sla hout in bulk op &amp; lever het." />
-        <text name="function_woodChipDelivery" text="Sla houtsnippers in bulk op &amp; lever ze." />
+        <text name="function_woodStorageDistribution" text="Sla hout in bulk op &amp; lever het." />
+        <text name="function_woodChipDistribution" text="Sla houtsnippers in bulk op &amp; lever ze." />
         <text name="function_sawmillExtension" text="Verhoogt de opslagcapaciteit van je zagerij. Moet in de buurt van een zagerij worden geplaatst." />
         
         <text name="warning_sawmillTooFar" text="Een zagerij-uitbreiding moet naast een zagerij worden geplaatst." />

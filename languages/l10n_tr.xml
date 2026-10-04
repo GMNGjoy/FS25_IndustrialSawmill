@@ -7,14 +7,13 @@
         <text name="shopItem_industrialSawmillBuy" text="Endüstriyel Kereste Fabrikası (Buradan Satın Al)" />
         <text name="shopItem_industrialSawmillWarehouse" text="Endüstriyel Kereste Fabrikası (Depo)" />
         <text name="shopItem_industrialSawmillAuto" text="Endüstriyel Kereste Fabrikası (Üretim, Otomatik)" />
-        <text name="shopItem_industrialSawmillDelivery" text="Endüstriyel Kereste Dağıtımı" />
-        <text name="shopItem_industrialExtensionSmall" text="Endüstriyel Genişletme (Küçük)" />
-        <text name="shopItem_industrialExtensionLarge" text="Endüstriyel Genişletme (Büyük)" />
+        <text name="shopItem_industrialSawmillDistribution" text="Endüstriyel Kereste Dağıtımı" />
+        <text name="shopItem_industrialWoodchipDistribution" text="Endüstriyel Odun Yongası Dağıtımı" />
         
         <text name="function_woodProductSell" text="Odun, paletli ahşap ürünleri ve odun yongalarını doğrudan sat!" />
         <text name="function_woodProductBuy" text="Ormancılık yapmak istemiyor musun? Paletli ahşap ürünlerini buradan satın al!" />
-        <text name="function_woodStorageDelivery" text="Odunu toplu olarak depola &amp; teslim et." />
-        <text name="function_woodChipDelivery" text="Odun yongalarını toplu olarak depola &amp; teslim et." />
+        <text name="function_woodStorageDistribution" text="Odunu toplu olarak depola &amp; teslim et." />
+        <text name="function_woodChipDistribution" text="Odun yongalarını toplu olarak depola &amp; teslim et." />
         <text name="function_sawmillExtension" text="Kereste fabrikanın depolama kapasitesini artırır. Bir kereste fabrikasının yakınına yerleştirilmelidir." />
         
         <text name="warning_sawmillTooFar" text="Kereste fabrikası genişletmesi bir kereste fabrikasının yanına yerleştirilmelidir." />

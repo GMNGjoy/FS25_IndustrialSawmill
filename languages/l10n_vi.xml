@@ -7,14 +7,13 @@
         <text name="shopItem_industrialSawmillBuy" text="Xưởng cưa công nghiệp (Mua tại đây)" />
         <text name="shopItem_industrialSawmillWarehouse" text="Xưởng cưa công nghiệp (Kho)" />
         <text name="shopItem_industrialSawmillAuto" text="Xưởng cưa công nghiệp (Sản xuất, Tự động)" />
-        <text name="shopItem_industrialSawmillDelivery" text="Trung tâm phân phối gỗ công nghiệp" />
-        <text name="shopItem_industrialExtensionSmall" text="Phần mở rộng công nghiệp (Nhỏ)" />
-        <text name="shopItem_industrialExtensionLarge" text="Phần mở rộng công nghiệp (Lớn)" />
+        <text name="shopItem_industrialSawmillDistribution" text="Trung tâm phân phối gỗ công nghiệp" />
+        <text name="shopItem_industrialWoodchipDistribution" text="Trung tâm phân phối dăm gỗ công nghiệp" />
         
         <text name="function_woodProductSell" text="Bán trực tiếp gỗ, sản phẩm gỗ đóng pallet và dăm gỗ!" />
         <text name="function_woodProductBuy" text="Không muốn làm lâm nghiệp? Mua sản phẩm gỗ đóng pallet tại đây!" />
-        <text name="function_woodStorageDelivery" text="Lưu trữ &amp; giao gỗ số lượng lớn." />
-        <text name="function_woodChipDelivery" text="Lưu trữ &amp; giao dăm gỗ số lượng lớn." />
+        <text name="function_woodStorageDistribution" text="Lưu trữ &amp; giao gỗ số lượng lớn." />
+        <text name="function_woodChipDistribution" text="Lưu trữ &amp; giao dăm gỗ số lượng lớn." />
         <text name="function_sawmillExtension" text="Tăng sức chứa kho của xưởng cưa. Phải được đặt gần xưởng cưa." />
         
         <text name="warning_sawmillTooFar" text="Phần mở rộng xưởng cưa phải được đặt cạnh xưởng cưa." />

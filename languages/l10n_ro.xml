@@ -7,14 +7,13 @@
         <text name="shopItem_industrialSawmillBuy" text="Gater industrial (Cumpără aici)" />
         <text name="shopItem_industrialSawmillWarehouse" text="Gater industrial (Depozit)" />
         <text name="shopItem_industrialSawmillAuto" text="Gater industrial (Producție, Auto)" />
-        <text name="shopItem_industrialSawmillDelivery" text="Distribuție industrială de lemn" />
-        <text name="shopItem_industrialExtensionSmall" text="Extensie industrială (Mică)" />
-        <text name="shopItem_industrialExtensionLarge" text="Extensie industrială (Mare)" />
+        <text name="shopItem_industrialSawmillDistribution" text="Distribuție industrială de lemn" />
+        <text name="shopItem_industrialWoodchipDistribution" text="Distribuție industrială de așchii de lemn" />
         
         <text name="function_woodProductSell" text="Vinde direct lemn, produse din lemn paletizate și așchii de lemn!" />
         <text name="function_woodProductBuy" text="Nu ai chef de silvicultură? Cumpără aici produse din lemn paletizate!" />
-        <text name="function_woodStorageDelivery" text="Depozitează &amp; livrează lemn în vrac." />
-        <text name="function_woodChipDelivery" text="Depozitează &amp; livrează așchii de lemn în vrac." />
+        <text name="function_woodStorageDistribution" text="Depozitează &amp; livrează lemn în vrac." />
+        <text name="function_woodChipDistribution" text="Depozitează &amp; livrează așchii de lemn în vrac." />
         <text name="function_sawmillExtension" text="Mărește capacitatea de depozitare a gaterului tău. Trebuie amplasată lângă un gater." />
         
         <text name="warning_sawmillTooFar" text="O extensie de gater trebuie amplasată lângă un gater." />

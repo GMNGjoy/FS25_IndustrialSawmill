@@ -9,14 +9,13 @@
         <text name="shopItem_industrialSawmillBuy" text="Tartak przemysłowy (Kup tutaj)" />
         <text name="shopItem_industrialSawmillWarehouse" text="Tartak przemysłowy (Magazyn)" />
         <text name="shopItem_industrialSawmillAuto" text="Tartak przemysłowy (Produkcja, Auto)" />
-        <text name="shopItem_industrialSawmillDelivery" text="Przemysłowa dystrybucja drewna" />
-        <text name="shopItem_industrialExtensionSmall" text="Rozbudowa przemysłowa (Mała)" />
-        <text name="shopItem_industrialExtensionLarge" text="Rozbudowa przemysłowa (Duża)" />
+        <text name="shopItem_industrialSawmillDistribution" text="Przemysłowa dystrybucja drewna" />
+        <text name="shopItem_industrialWoodchipDistribution" text="Przemysłowa dystrybucja zrębków" />
         
         <text name="function_woodProductSell" text="Sprzedawaj bezpośrednio drewno, drewniane produkty na paletach i zrębki!" />
         <text name="function_woodProductBuy" text="Nie chcesz zajmować się leśnictwem? Kup tutaj drewniane produkty na paletach!" />
-        <text name="function_woodStorageDelivery" text="Przechowuj &amp; dostarczaj drewno luzem." />
-        <text name="function_woodChipDelivery" text="Przechowuj &amp; dostarczaj zrębki luzem." />
+        <text name="function_woodStorageDistribution" text="Przechowuj &amp; dostarczaj drewno luzem." />
+        <text name="function_woodChipDistribution" text="Przechowuj &amp; dostarczaj zrębki luzem." />
         <text name="function_sawmillExtension" text="Zwiększa pojemność magazynową tartaku. Musi być umieszczona w pobliżu tartaku." />
         
         <text name="warning_sawmillTooFar" text="Rozbudowa tartaku musi zostać umieszczona obok tartaku." />

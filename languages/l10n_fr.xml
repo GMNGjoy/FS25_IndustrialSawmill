@@ -7,14 +7,13 @@
         <text name="shopItem_industrialSawmillBuy" text="Scierie industrielle (Acheter ici)" />
         <text name="shopItem_industrialSawmillWarehouse" text="Scierie industrielle (Entrepôt)" />
         <text name="shopItem_industrialSawmillAuto" text="Scierie industrielle (Production, Auto)" />
-        <text name="shopItem_industrialSawmillDelivery" text="Distribution industrielle de bois" />
-        <text name="shopItem_industrialExtensionSmall" text="Extension industrielle (Petite)" />
-        <text name="shopItem_industrialExtensionLarge" text="Extension industrielle (Grande)" />
+        <text name="shopItem_industrialSawmillDistribution" text="Distribution industrielle de bois" />
+        <text name="shopItem_industrialWoodchipDistribution" text="Distribution industrielle de copeaux de bois" />
         
         <text name="function_woodProductSell" text="Vendez directement du bois, des produits en bois sur palettes et des copeaux de bois !" />
         <text name="function_woodProductBuy" text="Pas envie de faire de la sylviculture ? Achetez ici des produits en bois sur palettes !" />
-        <text name="function_woodStorageDelivery" text="Stockez &amp; livrez du bois en vrac." />
-        <text name="function_woodChipDelivery" text="Stockez &amp; livrez des copeaux de bois en vrac." />
+        <text name="function_woodStorageDistribution" text="Stockez &amp; livrez du bois en vrac." />
+        <text name="function_woodChipDistribution" text="Stockez &amp; livrez des copeaux de bois en vrac." />
         <text name="function_sawmillExtension" text="Augmente la capacité de stockage de votre scierie. Doit être placée près d'une scierie." />
         
         <text name="warning_sawmillTooFar" text="Une extension de scierie doit être placée à côté d'une scierie." />

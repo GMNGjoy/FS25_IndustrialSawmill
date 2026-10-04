@@ -7,14 +7,13 @@
         <text name="shopItem_industrialSawmillBuy" text="Serraria industrial (Comprar aqui)" />
         <text name="shopItem_industrialSawmillWarehouse" text="Serraria industrial (Armazém)" />
         <text name="shopItem_industrialSawmillAuto" text="Serraria industrial (Produção, Auto)" />
-        <text name="shopItem_industrialSawmillDelivery" text="Distribuição industrial de madeira" />
-        <text name="shopItem_industrialExtensionSmall" text="Expansão industrial (Pequena)" />
-        <text name="shopItem_industrialExtensionLarge" text="Expansão industrial (Grande)" />
+        <text name="shopItem_industrialSawmillDistribution" text="Distribuição industrial de madeira" />
+        <text name="shopItem_industrialWoodchipDistribution" text="Distribuição industrial de cavacos de madeira" />
         
         <text name="function_woodProductSell" text="Venda diretamente madeira, produtos de madeira em paletes e cavacos de madeira!" />
         <text name="function_woodProductBuy" text="Não quer mexer com silvicultura? Compre aqui produtos de madeira em paletes!" />
-        <text name="function_woodStorageDelivery" text="Armazene &amp; entregue madeira a granel." />
-        <text name="function_woodChipDelivery" text="Armazene &amp; entregue cavacos de madeira a granel." />
+        <text name="function_woodStorageDistribution" text="Armazene &amp; entregue madeira a granel." />
+        <text name="function_woodChipDistribution" text="Armazene &amp; entregue cavacos de madeira a granel." />
         <text name="function_sawmillExtension" text="Aumenta a capacidade de armazenamento da sua serraria. Deve ser colocada perto de uma serraria." />
         
         <text name="warning_sawmillTooFar" text="Uma expansão de serraria deve ser colocada ao lado de uma serraria." />

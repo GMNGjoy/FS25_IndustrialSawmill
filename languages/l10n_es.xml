@@ -7,14 +7,13 @@
         <text name="shopItem_industrialSawmillBuy" text="Aserradero industrial (Comprar aquí)" />
         <text name="shopItem_industrialSawmillWarehouse" text="Aserradero industrial (Almacén)" />
         <text name="shopItem_industrialSawmillAuto" text="Aserradero industrial (Producción, Auto)" />
-        <text name="shopItem_industrialSawmillDelivery" text="Distribución industrial de madera" />
-        <text name="shopItem_industrialExtensionSmall" text="Ampliación industrial (Pequeña)" />
-        <text name="shopItem_industrialExtensionLarge" text="Ampliación industrial (Grande)" />
+        <text name="shopItem_industrialSawmillDistribution" text="Distribución industrial de madera" />
+        <text name="shopItem_industrialWoodchipDistribution" text="Distribución industrial de astillas de madera" />
         
         <text name="function_woodProductSell" text="¡Vende directamente madera, productos de madera en palés y astillas de madera!" />
         <text name="function_woodProductBuy" text="¿No te apetece la silvicultura? ¡Compra aquí productos de madera en palés!" />
-        <text name="function_woodStorageDelivery" text="Almacena &amp; entrega madera a granel." />
-        <text name="function_woodChipDelivery" text="Almacena &amp; entrega astillas de madera a granel." />
+        <text name="function_woodStorageDistribution" text="Almacena &amp; entrega madera a granel." />
+        <text name="function_woodChipDistribution" text="Almacena &amp; entrega astillas de madera a granel." />
         <text name="function_sawmillExtension" text="Aumenta la capacidad de almacenamiento de tu aserradero. Debe colocarse cerca de un aserradero." />
         
         <text name="warning_sawmillTooFar" text="Una ampliación del aserradero debe colocarse junto a un aserradero." />

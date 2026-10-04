@@ -7,14 +7,13 @@
         <text name="shopItem_industrialSawmillBuy" text="工業鋸木廠 (購買)" />
         <text name="shopItem_industrialSawmillWarehouse" text="工業鋸木廠 (倉庫)" />
         <text name="shopItem_industrialSawmillAuto" text="工業鋸木廠 (生產, 自動)" />
-        <text name="shopItem_industrialSawmillDelivery" text="工業木材配送中心" />
-        <text name="shopItem_industrialExtensionSmall" text="工業擴建 (小)" />
-        <text name="shopItem_industrialExtensionLarge" text="工業擴建 (大)" />
+        <text name="shopItem_industrialSawmillDistribution" text="工業木材配送中心" />
+        <text name="shopItem_industrialWoodchipDistribution" text="工業木屑配送中心" />
         
         <text name="function_woodProductSell" text="在此直接出售木材、棧板木製品和木屑！" />
         <text name="function_woodProductBuy" text="不想從事林業？在這裡購買棧板木製品！" />
-        <text name="function_woodStorageDelivery" text="大量儲存和配送木材。" />
-        <text name="function_woodChipDelivery" text="大量儲存和配送木屑。" />
+        <text name="function_woodStorageDistribution" text="大量儲存和配送木材。" />
+        <text name="function_woodChipDistribution" text="大量儲存和配送木屑。" />
         <text name="function_sawmillExtension" text="增加鋸木廠的儲存容量。必須放置在鋸木廠附近。" />
         
         <text name="warning_sawmillTooFar" text="鋸木廠擴建必須放置在鋸木廠旁邊。" />

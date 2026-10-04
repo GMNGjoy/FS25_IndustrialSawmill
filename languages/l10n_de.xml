@@ -9,14 +9,13 @@
         <text name="shopItem_industrialSawmillBuy" text="Industrielles Sägewerk (Verkauf)" />
         <text name="shopItem_industrialSawmillWarehouse" text="Industrielles Sägewerk (Händler)" />
         <text name="shopItem_industrialSawmillAuto" text="Industrielles Sägewerk (Produktion, Auto)" />
-        <text name="shopItem_industrialSawmillDelivery" text="Industrielle Holzverteilung" />
-        <text name="shopItem_industrialExtensionSmall" text="Industrielle Erweiterung (Klein)" />
-        <text name="shopItem_industrialExtensionLarge" text="Industrielle Erweiterung (Groß)" />
+        <text name="shopItem_industrialSawmillDistribution" text="Industrielle Holzverteilung" />
+        <text name="shopItem_industrialWoodchipDistribution" text="Industrielle Hackschnitzelverteilung" />
         
         <text name="function_woodProductSell" text="Verkaufe hier Holz, Holzprodukte auf Palleten und Großmengen an Hackschnitzeln!" />
         <text name="function_woodProductBuy" text="Keine Lust auf Forstwirtschaft? Hier kannst du Holzprodukte auf Palleten kaufen!" />
-        <text name="function_woodStorageDelivery" text="Holz in großen Mengen lagern &amp; liefern." />
-        <text name="function_woodChipDelivery" text="Hackschnitzel in großen Mengen lagern &amp; liefern." />
+        <text name="function_woodStorageDistribution" text="Holz in großen Mengen lagern &amp; liefern." />
+        <text name="function_woodChipDistribution" text="Hackschnitzel in großen Mengen lagern &amp; liefern." />
         <text name="function_sawmillExtension" text="Erhöht die Lagerkapazität deines Sägewerks. Muss in der Nähe eines Sägewerks platziert werden." />
         
         <text name="warning_sawmillTooFar" text="Eine Sägewerkserweiterung muss neben einem Sägewerk platziert werden." />

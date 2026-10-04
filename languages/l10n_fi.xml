@@ -7,14 +7,13 @@
         <text name="shopItem_industrialSawmillBuy" text="Teollisuussaha (Osta täältä)" />
         <text name="shopItem_industrialSawmillWarehouse" text="Teollisuussaha (Varasto)" />
         <text name="shopItem_industrialSawmillAuto" text="Teollisuussaha (Tuotanto, Auto)" />
-        <text name="shopItem_industrialSawmillDelivery" text="Teollinen puunjakelu" />
-        <text name="shopItem_industrialExtensionSmall" text="Teollisuuslaajennus (Pieni)" />
-        <text name="shopItem_industrialExtensionLarge" text="Teollisuuslaajennus (Suuri)" />
+        <text name="shopItem_industrialSawmillDistribution" text="Teollinen puunjakelu" />
+        <text name="shopItem_industrialWoodchipDistribution" text="Teollinen hakkeenjakelu" />
         
         <text name="function_woodProductSell" text="Myy suoraan puuta, lavoille pakattuja puutuotteita ja haketta!" />
         <text name="function_woodProductBuy" text="Etkö halua harjoittaa metsätaloutta? Osta lavoille pakattuja puutuotteita täältä!" />
-        <text name="function_woodStorageDelivery" text="Varastoi &amp; toimita puuta irtotavarana." />
-        <text name="function_woodChipDelivery" text="Varastoi &amp; toimita haketta irtotavarana." />
+        <text name="function_woodStorageDistribution" text="Varastoi &amp; toimita puuta irtotavarana." />
+        <text name="function_woodChipDistribution" text="Varastoi &amp; toimita haketta irtotavarana." />
         <text name="function_sawmillExtension" text="Kasvattaa sahasi varastokapasiteettia. On sijoitettava sahan lähelle." />
         
         <text name="warning_sawmillTooFar" text="Sahan laajennus on sijoitettava sahan viereen." />

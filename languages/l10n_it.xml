@@ -7,14 +7,13 @@
         <text name="shopItem_industrialSawmillBuy" text="Segheria industriale (Compra qui)" />
         <text name="shopItem_industrialSawmillWarehouse" text="Segheria industriale (Magazzino)" />
         <text name="shopItem_industrialSawmillAuto" text="Segheria industriale (Produzione, Auto)" />
-        <text name="shopItem_industrialSawmillDelivery" text="Distribuzione industriale del legname" />
-        <text name="shopItem_industrialExtensionSmall" text="Ampliamento industriale (Piccolo)" />
-        <text name="shopItem_industrialExtensionLarge" text="Ampliamento industriale (Grande)" />
+        <text name="shopItem_industrialSawmillDistribution" text="Distribuzione industriale del legname" />
+        <text name="shopItem_industrialWoodchipDistribution" text="Distribuzione industriale del cippato" />
         
         <text name="function_woodProductSell" text="Vendi direttamente legname, prodotti in legno pallettizzati e cippato!" />
         <text name="function_woodProductBuy" text="Non ti va di occuparti di silvicoltura? Acquista qui prodotti in legno pallettizzati!" />
-        <text name="function_woodStorageDelivery" text="Stocca &amp; consegna legname sfuso." />
-        <text name="function_woodChipDelivery" text="Stocca &amp; consegna cippato sfuso." />
+        <text name="function_woodStorageDistribution" text="Stocca &amp; consegna legname sfuso." />
+        <text name="function_woodChipDistribution" text="Stocca &amp; consegna cippato sfuso." />
         <text name="function_sawmillExtension" text="Aumenta la capacità di stoccaggio della tua segheria. Deve essere posizionato vicino a una segheria." />
         
         <text name="warning_sawmillTooFar" text="Un ampliamento della segheria deve essere posizionato accanto a una segheria." />

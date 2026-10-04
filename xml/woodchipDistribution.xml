@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <placeable type="productionPoint" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://validation.gdn.giants-software.com/xml/fs25/placeable.xsd">
     <storeData>
-        <name>$l10n_shopItem_industrialWoodchipDelivery</name>
+        <name>$l10n_shopItem_industrialWoodchipDistribution</name>
         <functions>
             <function>$l10n_function_productionPoint</function>
-            <function>$l10n_function_woodChipDelivery</function>
+            <function>$l10n_function_woodChipDistribution</function>
         </functions>
-        <image>icons/store_industrialWoodchipDelivery.png</image>
-        <price>2500</price>
+        <image>icons/store_industrialWoodchipDistribution.png</image>
+        <price>3000</price>
         <lifetime>100</lifetime>
-        <dailyUpkeep>0.3</dailyUpkeep>
+        <dailyUpkeep>0.2</dailyUpkeep>
         <canBeSold>true</canBeSold>
         <showInStore>true</showInStore>
         <rotation>110</rotation>
@@ -72,7 +72,7 @@
 
     <productionPoint>
         <productions sharedThroughputCapacity="false">
-            <production id="delivery" name="%s %s" params="$l10n_fillType_woodchips|$l10n_delivery" cyclesPerHour="100" costsPerActiveHour="0.5">
+            <production id="delivery" name="%s %s" params="$l10n_fillType_woodChips|$l10n_distribution" cyclesPerHour="100" costsPerActiveHour="0.5">
                 <inputs>
                     <input fillType="WOODCHIPS" amount="100" />
                 </inputs>
@@ -82,7 +82,7 @@
             </production>
         </productions>
 
-        <storage node="sawmillDelivery" isExtension="true" fillLevelSyncThreshold="50" >
+        <storage node="woodchipDelivery" isExtension="true" fillLevelSyncThreshold="50" >
             <capacity fillType="WOODCHIPS" capacity="50000" />
         </storage>
 
@@ -106,7 +106,8 @@
 
     <triggerMarkers>
         <triggerMarker node="unloadTriggerMarker" filename="$data/shared/assets/marker/markerIconUnload.i3d" adjustToGround="true" />
-        <triggerMarker node="loadWoodchipTriggerMarker" filename="$data/shared/assets/marker/markerIconLoad.i3d" adjustToGround="true" />
+        <triggerMarker node="loadTriggerMarker" filename="$data/shared/assets/marker/markerIconLoad.i3d" adjustToGround="true" />
+        <triggerMarker node="playerTriggerMarker" filename="$data/shared/assets/marker/markerIconWrench.i3d" adjustToGround="false" />
 
         <triggerMarker node="warningStripe-loading" />
     </triggerMarkers>
@@ -116,6 +117,7 @@
     </dynamicallyLoadedParts>
 
     <i3dMappings>
+        <i3dMapping id="woodchipDelivery" node="0>" />
         <i3dMapping id="clearArea1Start" node="0>1|0" />
         <i3dMapping id="clearArea1Width" node="0>1|0|0" />
         <i3dMapping id="clearArea1Height" node="0>1|0|1" />
@@ -125,9 +127,6 @@
         <i3dMapping id="levelArea1Start" node="0>2|0" />
         <i3dMapping id="levelArea1Width" node="0>2|0|0" />
         <i3dMapping id="levelArea1Height" node="0>2|0|1" />
-        <i3dMapping id="indoorArea1Start" node="0>3|0" />
-        <i3dMapping id="indoorArea1Width" node="0>3|0|0" />
-        <i3dMapping id="indoorArea1Height" node="0>3|0|1" />
         <i3dMapping id="testArea1Start" node="0>4|0" />
         <i3dMapping id="testArea1End" node="0>4|0|0" />
         <i3dMapping id="tipOcclusionUpdateArea1Start" node="0>5|0" />
@@ -135,6 +134,8 @@
 
         <i3dMapping id="infoTrigger" node="0>6|0" />
         <i3dMapping id="teleportNode" node="0>6|1" />
+        <i3dMapping id="playerTrigger" node="0>6|2" />
+        <i3dMapping id="playerTriggerMarker" node="0>6|2|0" />
 
         <i3dMapping id="warningStripe-loading" node="0>8|0" />
         <i3dMapping id="unloadBulkTrigger" node="0>8|1|0" />
@@ -145,6 +146,6 @@
         
         <i3dMapping id="loadingStation" node="0>9" />
         <i3dMapping id="loadWoodchipTrigger" node="0>9|0" />
-        <i3dMapping id="loadWoodchipTriggerMarker" node="0>9|1" />
+        <i3dMapping id="loadTriggerMarker" node="0>9|1" />
     </i3dMappings>
 </placeable>
