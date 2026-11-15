@@ -83,13 +83,14 @@
         </productions>
 
         <storage node="woodchipDelivery" isExtension="true" fillLevelSyncThreshold="50" >
-            <capacity fillType="WOODCHIPS" capacity="50000" />
+            <capacity fillType="WOODCHIPS" capacity="75000" />
         </storage>
 
         <sellingStation node="sellingStation" supportsExtension="true" storageRadius="25" hideFromPricesMenu="true">
             <unloadTrigger fillTypes="WOODCHIPS" priceScale="1.5" exactFillRootNode="unloadBulkTrigger" />
             <baleTrigger fillTypes="WOODCHIPS" priceScale="1.5" deleteLitersPerSecond="10000" triggerNode="unloadBaleTrigger" />
             <palletTrigger fillTypes="WOODCHIPS" priceScale="1.5" triggerNode="unloadPalletTrigger" />
+            <unloadTrigger fillTypes="WOODCHIPS" priceScale="1.5" exactFillRootNode="unloadChipTrigger" />
         </sellingStation>
 
         <loadingStation node="loadingStation" >
@@ -137,15 +138,18 @@
         <i3dMapping id="playerTrigger" node="0>6|2" />
         <i3dMapping id="playerTriggerMarker" node="0>6|2|0" />
 
+        <i3dMapping id="sellingStation" node="0>8" />
         <i3dMapping id="warningStripe-loading" node="0>8|0" />
         <i3dMapping id="unloadBulkTrigger" node="0>8|1|0" />
         <i3dMapping id="unloadPalletTrigger" node="0>8|1|1" />
         <i3dMapping id="unloadBaleTrigger" node="0>8|1|2" />
         <i3dMapping id="unloadTriggerMarker" node="0>8|2" />
+        <i3dMapping id="unloadChipTrigger" node="0>8|1|3" />
         <i3dMapping id="grateLinkNode" node="0>8|3" />
         
         <i3dMapping id="loadingStation" node="0>9" />
         <i3dMapping id="loadWoodchipTrigger" node="0>9|0" />
         <i3dMapping id="loadTriggerMarker" node="0>9|1" />
+        
     </i3dMappings>
 </placeable>

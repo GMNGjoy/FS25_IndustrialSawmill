@@ -156,6 +156,7 @@
                 <spawnPlace startNode="plankSpawn7Start" endNode="plankSpawn7End" fillTypes="PLANKS"/>
                 <spawnPlace startNode="plankSpawn8Start" endNode="plankSpawn8End" fillTypes="PLANKS"/>
                 <spawnPlace startNode="plankSpawn9Start" endNode="plankSpawn9End" fillTypes="PLANKS"/>
+            </spawnPlaces>
         </palletSpawner>
 
         <playerTrigger node="playerTrigger" />

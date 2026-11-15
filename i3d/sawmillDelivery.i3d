@@ -180,9 +180,9 @@
           </Shape>
         </TransformGroup>
         <TransformGroup name="constructionMaterial12" lockedgroup="true" rotation="-0 90 0" visibility="false" nodeId="210">
-          <TransformGroup name="visual_lod" rotation="-0 -90 0" nodeId="211">
-            <Shape name="LOD0" rotation="-0 90 0" shapeId="23" nodeId="212" castsShadows="true" receiveShadows="true" materialIds="7"/>
-            <Shape name="LOD1" rotation="-0 90 0" shapeId="24" nodeId="213" castsShadows="true" receiveShadows="true" materialIds="7"/>
+          <TransformGroup name="visual_lod" rotation="-0 -90 0" lodDistance="0 40" nodeId="211">
+            <Shape name="LOD0" rotation="-0 90 0" shapeId="23" clipDistance="150" nodeId="212" castsShadows="true" receiveShadows="true" materialIds="7"/>
+            <Shape name="LOD1" rotation="-0 90 0" shapeId="24" clipDistance="150" nodeId="213" castsShadows="true" receiveShadows="true" materialIds="7"/>
           </TransformGroup>
           <Shape name="col" shapeId="25" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="214" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="11"/>
         </TransformGroup>
